@@ -1,0 +1,551 @@
+student_id,student_name,department,semester,subject,attendance_percentage,study_hours_per_week,assignment_score,exam_score,grade,academic_status
+20240001,Gaurav Chavan,Electronics & Telecom,4,Database Management Systems,54.7,7.9,10.7,44.8,C,Pass
+20240002,Rupesh Wagh,Information Technology,3,Data Structures & Algorithms,64.3,10.1,9.7,46.1,C,Pass
+20240003,Manish Wagh,Computer Science,6,Software Engineering,72.5,11.8,14.1,55.3,C,Pass
+20240004,Sneha Shinde,Electronics & Telecom,4,Database Management Systems,90.7,30.8,16.7,88.7,A+,Distinction
+20240005,Rohit Gupta,Electronics & Telecom,3,Computer Networks,84.3,19.0,15.4,76.3,A,First Class
+20240006,Meera More,Civil,4,Data Structures & Algorithms,53.1,5.3,8.3,32.1,F,Fail
+20240007,Nikhil Kulkarni,Mechanical,5,Computer Networks,78.5,21.8,14.8,71.8,B,Second Class
+20240008,Priya Deshmukh,Civil,4,Software Engineering,78.9,24.4,15.2,86.5,A+,Distinction
+20240009,Siddharth Verma,Electronics & Telecom,3,Database Management Systems,92.8,27.0,17.8,85.5,A+,Distinction
+20240010,Pallavi Shinde,Computer Science,6,Computer Networks,92.8,28.8,17.0,88.0,A+,Distinction
+20240011,Siddharth Kadam,Electronics & Telecom,6,Software Engineering,66.9,15.2,14.6,62.4,B,Second Class
+20240012,Deepak Patil,Information Technology,4,Database Management Systems,85.6,26.2,15.2,83.3,A,First Class
+20240013,Tanvi Mane,Electronics & Telecom,3,Data Structures & Algorithms,83.1,23.1,15.3,82.0,A,First Class
+20240014,Gaurav Pawar,Mechanical,4,Computer Networks,59.3,4.1,10.9,48.2,C,Pass
+20240015,Kavita Mane,Information Technology,5,Software Engineering,74.1,21.1,15.5,74.2,B,Second Class
+20240016,Zoya Chavan,Civil,5,Computer Networks,63.2,4.5,12.2,49.7,C,Pass
+20240017,Rakesh Verma,Information Technology,4,Software Engineering,86.3,30.5,17.6,86.8,A+,Distinction
+20240018,Manish Jadhav,Computer Science,6,Software Engineering,62.5,8.6,11.5,55.7,C,Pass
+20240019,Manish Sharma,Electronics & Telecom,6,Operating Systems,73.2,16.3,12.2,60.4,B,Second Class
+20240020,Rohan Chavan,Civil,4,Software Engineering,57.5,10.2,11.0,44.7,C,Pass
+20240021,Amit Shinde,Information Technology,4,Operating Systems,77.3,22.7,13.7,81.6,A,First Class
+20240022,Pallavi Pandey,Mechanical,4,Computer Networks,82.5,26.6,14.9,82.8,A,First Class
+20240023,Sneha Wagh,Mechanical,3,Data Structures & Algorithms,61.7,5.7,11.8,40.0,C,Pass
+20240024,Mayur Sharma,Civil,6,Database Management Systems,68.7,15.8,12.0,67.4,B,Second Class
+20240025,Suresh Kadam,Information Technology,3,Software Engineering,96.0,27.4,20.0,98.5,A+,Distinction
+20240026,Karan Wagh,Mechanical,6,Database Management Systems,96.1,28.2,17.6,87.4,A+,Distinction
+20240027,Sameer Singh,Mechanical,5,Computer Networks,86.7,23.5,17.9,86.8,A+,Distinction
+20240028,Vikram Jadhav,Computer Science,5,Database Management Systems,95.0,31.1,19.3,98.5,A+,Distinction
+20240029,Ananya Patil,Civil,6,Software Engineering,92.3,29.7,16.7,93.8,A+,Distinction
+20240030,Kavita Deshmukh,Civil,3,Database Management Systems,78.6,15.3,14.8,68.9,B,Second Class
+20240031,Amit Gupta,Information Technology,6,Software Engineering,74.9,19.8,13.5,73.0,B,Second Class
+20240032,Riya Verma,Electronics & Telecom,6,Database Management Systems,78.9,22.8,14.7,80.8,A,First Class
+20240033,Atul Chavan,Mechanical,3,Data Structures & Algorithms,77.0,19.1,13.2,68.3,B,Second Class
+20240034,Atul Verma,Electronics & Telecom,5,Database Management Systems,73.6,16.3,13.0,72.0,B,Second Class
+20240035,Zoya Chavan,Civil,5,Data Structures & Algorithms,86.8,30.3,16.1,85.9,A+,Distinction
+20240036,Siddharth Jadhav,Electronics & Telecom,5,Software Engineering,61.4,9.9,11.8,55.6,C,Pass
+20240037,Yash Sawant,Electronics & Telecom,3,Data Structures & Algorithms,85.9,21.8,14.6,76.7,A,First Class
+20240038,Harsh Singh,Computer Science,6,Software Engineering,84.4,23.8,14.9,87.4,A+,Distinction
+20240039,Isha Kadam,Information Technology,5,Software Engineering,76.3,19.5,12.8,68.3,B,Second Class
+20240040,Amit More,Computer Science,4,Data Structures & Algorithms,70.5,13.9,14.5,68.8,B,Second Class
+20240041,Isha Verma,Computer Science,4,Computer Networks,60.4,4.7,9.6,47.7,C,Pass
+20240042,Pooja Singh,Computer Science,3,Computer Networks,95.7,28.4,17.8,98.5,A+,Distinction
+20240043,Tanvi More,Electronics & Telecom,4,Database Management Systems,52.0,4.7,8.2,41.8,C,Pass
+20240044,Priya More,Civil,6,Software Engineering,61.1,13.3,12.9,52.4,C,Pass
+20240045,Rupesh Singh,Information Technology,3,Software Engineering,76.4,16.2,13.5,68.3,B,Second Class
+20240046,Yash Kulkarni,Mechanical,4,Operating Systems,56.3,5.2,9.7,44.9,C,Pass
+20240047,Mayur More,Mechanical,3,Operating Systems,82.7,21.4,14.4,82.5,A,First Class
+20240048,Yash Pawar,Mechanical,5,Computer Networks,83.9,23.5,15.1,83.0,A,First Class
+20240049,Sameer Gaikwad,Civil,5,Computer Networks,69.1,19.3,12.6,65.6,B,Second Class
+20240050,Rupesh Gupta,Electronics & Telecom,6,Computer Networks,68.5,16.4,12.9,68.6,B,Second Class
+20240051,Karan Deshmukh,Electronics & Telecom,5,Data Structures & Algorithms,91.8,26.9,18.7,87.9,A+,Distinction
+20240052,Mayur Jadhav,Information Technology,3,Database Management Systems,96.2,31.6,20.0,98.5,A+,Distinction
+20240053,Pallavi Sharma,Mechanical,6,Computer Networks,67.7,10.8,10.2,56.7,C,Pass
+20240054,Divya Wagh,Computer Science,4,Software Engineering,74.8,17.0,15.8,63.8,B,Second Class
+20240055,Harsh Kamble,Civil,5,Computer Networks,83.3,21.2,16.0,83.0,A,First Class
+20240056,Siddharth Kamble,Computer Science,6,Computer Networks,61.8,11.3,11.9,56.4,C,Pass
+20240057,Zoya Sawant,Computer Science,5,Computer Networks,55.3,6.2,8.7,37.9,F,Fail
+20240058,Manish Deshmukh,Computer Science,4,Database Management Systems,65.1,14.7,11.1,56.5,C,Pass
+20240059,Rohan Kadam,Mechanical,6,Data Structures & Algorithms,62.5,9.8,12.8,53.1,C,Pass
+20240060,Aditi Pandey,Mechanical,6,Data Structures & Algorithms,89.5,30.4,17.7,98.5,A+,Distinction
+20240061,Shreya Kadam,Civil,4,Computer Networks,63.2,10.1,9.5,47.3,C,Pass
+20240062,Sanket Gaikwad,Mechanical,4,Software Engineering,83.2,19.0,16.1,78.0,A,First Class
+20240063,Deepak Wagh,Computer Science,6,Database Management Systems,55.7,5.4,8.4,37.0,F,Fail
+20240064,Sameer Singh,Mechanical,5,Data Structures & Algorithms,78.2,17.2,12.9,74.6,B,Second Class
+20240065,Nikhil Deshmukh,Information Technology,3,Database Management Systems,55.8,9.6,8.7,39.7,F,Fail
+20240066,Gaurav Pandey,Computer Science,6,Operating Systems,80.5,25.5,16.5,86.4,A+,Distinction
+20240067,Gaurav Gaikwad,Electronics & Telecom,3,Software Engineering,53.6,4.7,9.9,45.3,C,Pass
+20240068,Sanket Sharma,Information Technology,4,Data Structures & Algorithms,79.9,23.5,16.5,84.5,A,First Class
+20240069,Pallavi Patil,Electronics & Telecom,6,Operating Systems,60.7,5.9,8.5,41.2,C,Pass
+20240070,Vikram Kulkarni,Mechanical,5,Computer Networks,82.4,23.8,17.1,88.7,A+,Distinction
+20240071,Priya Gupta,Civil,6,Computer Networks,76.5,16.2,13.3,71.6,B,Second Class
+20240072,Deepak Singh,Mechanical,4,Computer Networks,80.8,20.0,14.8,74.6,B,Second Class
+20240073,Riya Gaikwad,Mechanical,4,Operating Systems,84.4,26.3,18.3,90.1,A+,Distinction
+20240074,Priya Kadam,Information Technology,4,Data Structures & Algorithms,63.7,10.8,11.8,49.1,C,Pass
+20240075,Varun Sawant,Mechanical,3,Data Structures & Algorithms,65.6,12.2,11.0,57.0,C,Pass
+20240076,Sakshi Sawant,Civil,5,Computer Networks,95.7,31.9,18.7,98.5,A+,Distinction
+20240077,Rakesh Singh,Computer Science,3,Database Management Systems,71.9,12.8,14.9,64.4,B,Second Class
+20240078,Mayur Sharma,Mechanical,5,Software Engineering,94.4,31.3,18.1,92.3,A+,Distinction
+20240079,Mayur Pawar,Computer Science,5,Database Management Systems,70.9,12.5,11.4,51.4,C,Pass
+20240080,Ananya Kadam,Electronics & Telecom,4,Computer Networks,52.0,6.9,8.3,39.2,F,Fail
+20240081,Rohan Gaikwad,Information Technology,5,Computer Networks,53.2,7.2,9.4,42.5,C,Pass
+20240082,Ananya Jadhav,Computer Science,5,Data Structures & Algorithms,88.6,31.8,19.2,98.4,A+,Distinction
+20240083,Meera Verma,Civil,6,Computer Networks,88.1,29.4,18.1,91.7,A+,Distinction
+20240084,Pallavi Gupta,Information Technology,3,Database Management Systems,76.5,21.5,13.3,69.6,B,Second Class
+20240085,Siddharth Deshmukh,Computer Science,3,Computer Networks,74.8,16.6,13.2,62.5,B,Second Class
+20240086,Rahul Kamble,Information Technology,4,Operating Systems,88.7,26.1,18.1,94.9,A+,Distinction
+20240087,Sneha Kulkarni,Civil,4,Database Management Systems,96.6,29.4,17.4,91.2,A+,Distinction
+20240088,Rakesh Gupta,Civil,5,Computer Networks,63.6,7.5,11.9,54.9,C,Pass
+20240089,Yash Kadam,Mechanical,6,Data Structures & Algorithms,85.3,20.7,17.2,81.2,A,First Class
+20240090,Aditi Deshmukh,Computer Science,3,Operating Systems,82.5,20.1,14.4,75.5,A,First Class
+20240091,Suresh Singh,Computer Science,6,Computer Networks,93.3,31.1,18.4,94.9,A+,Distinction
+20240092,Divya Gaikwad,Electronics & Telecom,6,Computer Networks,74.1,12.1,14.6,62.3,B,Second Class
+20240093,Tanvi Deshmukh,Electronics & Telecom,5,Operating Systems,64.5,7.2,12.7,54.0,C,Pass
+20240094,Aarav Kadam,Mechanical,6,Data Structures & Algorithms,60.9,9.3,11.9,51.5,C,Pass
+20240095,Ananya Sharma,Electronics & Telecom,4,Operating Systems,76.1,16.3,12.7,72.7,B,Second Class
+20240096,Kunal Verma,Computer Science,5,Software Engineering,54.7,4.4,8.2,42.3,C,Pass
+20240097,Gaurav Kamble,Information Technology,4,Computer Networks,89.0,30.1,18.8,93.4,A+,Distinction
+20240098,Varun Sawant,Computer Science,6,Software Engineering,56.3,8.0,10.4,48.1,C,Pass
+20240099,Harsh Deshmukh,Electronics & Telecom,6,Operating Systems,92.6,30.2,19.9,94.3,A+,Distinction
+20240100,Rakesh Pandey,Civil,6,Database Management Systems,73.0,16.5,13.1,68.9,B,Second Class
+20240101,Sameer Kamble,Electronics & Telecom,4,Database Management Systems,73.9,20.0,15.4,65.7,B,Second Class
+20240102,Varun Bhosale,Mechanical,4,Computer Networks,87.6,31.0,19.8,93.6,A+,Distinction
+20240103,Divya Kamble,Information Technology,6,Data Structures & Algorithms,82.6,24.2,16.9,77.8,A,First Class
+20240104,Varun Singh,Electronics & Telecom,6,Data Structures & Algorithms,94.7,27.8,20.0,93.7,A+,Distinction
+20240105,Riya Sawant,Civil,3,Software Engineering,60.4,5.9,12.1,52.4,C,Pass
+20240106,Deepak Wagh,Information Technology,3,Computer Networks,59.0,8.7,8.6,42.7,C,Pass
+20240107,Ananya Pawar,Electronics & Telecom,5,Computer Networks,61.9,8.1,11.2,52.2,C,Pass
+20240108,Karan Gaikwad,Information Technology,6,Software Engineering,82.4,23.1,16.4,77.0,A,First Class
+20240109,Pranav Kamble,Electronics & Telecom,3,Computer Networks,93.9,29.2,17.3,93.5,A+,Distinction
+20240110,Rohit Pandey,Electronics & Telecom,6,Operating Systems,70.5,16.8,15.4,71.5,B,Second Class
+20240111,Divya Verma,Mechanical,5,Software Engineering,70.5,12.3,10.9,61.5,B,Second Class
+20240112,Sanket Singh,Information Technology,3,Software Engineering,90.3,24.9,19.2,92.9,A+,Distinction
+20240113,Nikhil Gupta,Electronics & Telecom,4,Database Management Systems,82.9,21.4,16.8,81.4,A,First Class
+20240114,Harsh Kulkarni,Information Technology,5,Computer Networks,54.7,4.9,7.9,43.6,C,Pass
+20240115,Riya Wagh,Computer Science,4,Database Management Systems,92.6,26.0,17.5,89.9,A+,Distinction
+20240116,Priya Gaikwad,Electronics & Telecom,6,Operating Systems,82.4,24.9,14.8,88.0,A+,Distinction
+20240117,Isha Verma,Mechanical,5,Data Structures & Algorithms,78.9,26.1,16.0,81.9,A,First Class
+20240118,Pranav Pandey,Mechanical,5,Data Structures & Algorithms,81.7,22.9,16.4,86.4,A+,Distinction
+20240119,Riya Gupta,Computer Science,3,Computer Networks,88.3,29.5,17.4,87.2,A+,Distinction
+20240120,Amit Pawar,Mechanical,3,Data Structures & Algorithms,65.5,10.6,11.4,51.2,C,Pass
+20240121,Manish Wagh,Civil,4,Computer Networks,86.7,22.3,17.1,88.4,A+,Distinction
+20240122,Priya Patil,Electronics & Telecom,4,Computer Networks,69.0,16.5,12.6,69.7,B,Second Class
+20240123,Sakshi Kadam,Electronics & Telecom,3,Computer Networks,73.9,11.7,15.1,66.0,B,Second Class
+20240124,Deepak Sharma,Civil,3,Data Structures & Algorithms,82.5,26.0,15.0,84.0,A,First Class
+20240125,Atul Kadam,Computer Science,4,Database Management Systems,62.9,13.2,13.3,49.8,C,Pass
+20240126,Isha Jadhav,Civil,5,Database Management Systems,65.8,7.1,9.9,45.4,C,Pass
+20240127,Pooja Pandey,Electronics & Telecom,3,Database Management Systems,60.1,11.4,10.7,45.5,C,Pass
+20240128,Atul Sawant,Mechanical,5,Software Engineering,78.2,20.6,14.0,75.2,A,First Class
+20240129,Zoya Pawar,Mechanical,3,Data Structures & Algorithms,100.0,32.0,19.7,97.2,A+,Distinction
+20240130,Suresh Deshmukh,Information Technology,5,Software Engineering,55.6,8.2,10.4,45.8,C,Pass
+20240131,Riya Bhosale,Civil,5,Computer Networks,74.5,18.2,15.4,64.7,B,Second Class
+20240132,Siddharth Sharma,Mechanical,6,Database Management Systems,77.2,15.6,13.9,70.0,B,Second Class
+20240133,Riya Wagh,Electronics & Telecom,5,Operating Systems,96.2,30.7,19.1,93.1,A+,Distinction
+20240134,Deepak Deshmukh,Mechanical,3,Operating Systems,88.4,26.7,17.8,90.0,A+,Distinction
+20240135,Rohan Kulkarni,Mechanical,5,Computer Networks,93.3,28.3,20.0,96.8,A+,Distinction
+20240136,Rohit Kulkarni,Civil,4,Database Management Systems,77.1,22.4,13.6,79.8,A,First Class
+20240137,Sakshi Kulkarni,Electronics & Telecom,4,Computer Networks,96.5,27.7,20.0,97.6,A+,Distinction
+20240138,Siddharth Chavan,Civil,5,Data Structures & Algorithms,66.0,9.1,10.9,48.6,C,Pass
+20240139,Aarav Gaikwad,Computer Science,6,Data Structures & Algorithms,63.4,8.0,9.3,50.3,C,Pass
+20240140,Neha Bhosale,Mechanical,6,Operating Systems,58.8,8.4,9.8,52.0,C,Pass
+20240141,Kunal Deshmukh,Information Technology,4,Database Management Systems,78.1,25.1,14.0,78.3,A,First Class
+20240142,Sneha Sawant,Civil,6,Computer Networks,70.4,11.6,11.2,55.3,C,Pass
+20240143,Rahul Pandey,Mechanical,5,Data Structures & Algorithms,72.1,10.2,11.0,51.0,C,Pass
+20240144,Neha Jadhav,Electronics & Telecom,5,Operating Systems,60.4,7.4,10.3,40.5,C,Pass
+20240145,Manish Verma,Civil,5,Data Structures & Algorithms,75.1,15.1,13.6,64.3,B,Second Class
+20240146,Atul Shinde,Civil,6,Software Engineering,73.8,15.3,12.9,62.6,B,Second Class
+20240147,Riya Gaikwad,Civil,6,Operating Systems,64.7,6.5,10.1,47.6,C,Pass
+20240148,Zoya Deshmukh,Mechanical,5,Operating Systems,68.8,10.2,10.6,55.1,C,Pass
+20240149,Zoya Mane,Computer Science,5,Operating Systems,89.4,24.4,18.6,83.8,A,First Class
+20240150,Isha Singh,Computer Science,4,Software Engineering,65.8,8.3,9.9,55.2,C,Pass
+20240151,Vikram Kamble,Civil,6,Software Engineering,88.7,22.0,16.2,88.6,A+,Distinction
+20240152,Riya Jadhav,Mechanical,3,Computer Networks,69.9,16.4,12.3,56.8,C,Pass
+20240153,Yash Deshmukh,Electronics & Telecom,6,Computer Networks,55.1,5.1,8.6,40.9,C,Pass
+20240154,Deepak Gupta,Civil,6,Computer Networks,85.7,20.2,17.2,72.9,B,Second Class
+20240155,Pallavi Sharma,Electronics & Telecom,6,Software Engineering,54.5,8.2,8.2,47.7,C,Pass
+20240156,Rohan Deshmukh,Civil,4,Data Structures & Algorithms,64.3,10.9,11.4,53.1,C,Pass
+20240157,Karan More,Electronics & Telecom,5,Computer Networks,69.1,15.4,13.4,66.5,B,Second Class
+20240158,Rohan Deshmukh,Electronics & Telecom,3,Software Engineering,78.9,23.0,16.4,81.2,A,First Class
+20240159,Kunal Jadhav,Electronics & Telecom,3,Software Engineering,88.4,22.6,16.2,84.8,A,First Class
+20240160,Sanket Jadhav,Civil,3,Operating Systems,79.9,19.6,14.5,68.3,B,Second Class
+20240161,Zoya Deshmukh,Mechanical,5,Data Structures & Algorithms,64.9,14.2,11.0,63.1,B,Second Class
+20240162,Vikram Sharma,Computer Science,4,Database Management Systems,64.2,6.2,9.5,49.0,C,Pass
+20240163,Zoya Patil,Electronics & Telecom,4,Software Engineering,65.0,14.5,13.5,63.3,B,Second Class
+20240164,Karan Kamble,Information Technology,6,Operating Systems,78.0,22.9,15.1,74.3,B,Second Class
+20240165,Suresh Verma,Civil,4,Operating Systems,98.1,31.0,20.0,96.6,A+,Distinction
+20240166,Pallavi Kamble,Mechanical,5,Computer Networks,74.2,18.1,12.8,63.3,B,Second Class
+20240167,Kunal Jadhav,Electronics & Telecom,3,Computer Networks,91.0,28.5,16.5,96.3,A+,Distinction
+20240168,Gaurav Pawar,Information Technology,4,Operating Systems,73.6,16.6,15.2,61.8,B,Second Class
+20240169,Nikhil Kamble,Electronics & Telecom,3,Computer Networks,57.8,5.5,8.9,47.8,C,Pass
+20240170,Sakshi Verma,Information Technology,5,Data Structures & Algorithms,91.1,27.5,19.2,87.6,A+,Distinction
+20240171,Rahul Sawant,Computer Science,6,Computer Networks,86.3,21.2,14.5,74.4,B,Second Class
+20240172,Isha Kadam,Civil,6,Data Structures & Algorithms,81.9,25.7,14.8,78.6,A,First Class
+20240173,Meera Kamble,Information Technology,3,Computer Networks,71.4,20.7,14.1,67.1,B,Second Class
+20240174,Isha Pawar,Mechanical,3,Software Engineering,70.7,13.9,11.8,62.2,B,Second Class
+20240175,Zoya More,Information Technology,3,Computer Networks,82.8,28.5,16.4,85.9,A+,Distinction
+20240176,Aditi More,Information Technology,5,Database Management Systems,86.5,24.5,18.0,89.0,A+,Distinction
+20240177,Rohan Jadhav,Information Technology,5,Software Engineering,71.3,13.5,14.4,64.5,B,Second Class
+20240178,Varun Gaikwad,Computer Science,3,Computer Networks,52.3,5.0,10.2,44.4,C,Pass
+20240179,Riya Pawar,Civil,6,Software Engineering,66.9,17.3,13.5,60.9,B,Second Class
+20240180,Ananya Shinde,Electronics & Telecom,3,Operating Systems,71.2,16.2,13.2,70.6,B,Second Class
+20240181,Rohan Gaikwad,Mechanical,6,Operating Systems,92.4,29.9,19.7,98.5,A+,Distinction
+20240182,Deepak Wagh,Civil,4,Software Engineering,60.8,12.2,10.6,49.3,C,Pass
+20240183,Suresh Gupta,Mechanical,4,Computer Networks,62.1,13.8,13.1,54.9,C,Pass
+20240184,Sneha Singh,Information Technology,3,Computer Networks,74.8,14.2,14.5,70.8,B,Second Class
+20240185,Isha Gupta,Mechanical,3,Database Management Systems,62.8,5.9,10.3,43.3,C,Pass
+20240186,Pallavi Patil,Civil,4,Computer Networks,91.0,30.6,19.4,97.7,A+,Distinction
+20240187,Zoya More,Mechanical,5,Operating Systems,59.3,11.0,11.8,51.0,C,Pass
+20240188,Sameer Kadam,Information Technology,5,Operating Systems,78.8,23.7,16.0,82.2,A,First Class
+20240189,Vikram Sharma,Information Technology,4,Data Structures & Algorithms,79.9,16.7,14.7,64.3,B,Second Class
+20240190,Riya More,Information Technology,5,Operating Systems,92.5,27.8,20.0,96.3,A+,Distinction
+20240191,Sakshi Mane,Computer Science,3,Database Management Systems,82.6,26.2,16.5,82.8,A,First Class
+20240192,Pallavi More,Mechanical,4,Software Engineering,83.6,28.8,16.6,91.6,A+,Distinction
+20240193,Varun Mane,Mechanical,6,Software Engineering,66.1,6.1,11.9,47.4,C,Pass
+20240194,Zoya More,Computer Science,4,Database Management Systems,79.2,16.1,12.9,62.1,B,Second Class
+20240195,Isha Pawar,Computer Science,4,Operating Systems,88.1,30.2,19.7,95.4,A+,Distinction
+20240196,Rahul Deshmukh,Electronics & Telecom,4,Software Engineering,68.5,11.7,12.9,51.4,C,Pass
+20240197,Karan Pandey,Civil,4,Database Management Systems,85.0,22.4,16.8,86.2,A+,Distinction
+20240198,Pallavi Patil,Information Technology,3,Data Structures & Algorithms,97.4,30.6,18.5,94.7,A+,Distinction
+20240199,Pallavi Wagh,Civil,3,Computer Networks,91.4,28.9,18.8,91.4,A+,Distinction
+20240200,Pooja Bhosale,Electronics & Telecom,6,Data Structures & Algorithms,77.3,23.3,14.9,76.8,A,First Class
+20240201,Rohan Gupta,Computer Science,5,Operating Systems,90.4,24.6,19.4,83.7,A,First Class
+20240202,Sakshi Mane,Civil,3,Operating Systems,59.1,10.8,10.6,44.6,C,Pass
+20240203,Ananya Pawar,Mechanical,6,Database Management Systems,100.0,31.0,20.0,98.5,A+,Distinction
+20240204,Riya Sharma,Computer Science,6,Software Engineering,80.1,17.1,14.9,65.1,B,Second Class
+20240205,Sanket Mane,Mechanical,4,Database Management Systems,71.3,20.3,13.1,70.6,B,Second Class
+20240206,Varun Pawar,Civil,3,Data Structures & Algorithms,78.8,16.1,15.5,73.2,B,Second Class
+20240207,Sakshi Patil,Mechanical,3,Software Engineering,75.5,19.7,13.7,69.3,B,Second Class
+20240208,Suresh Kadam,Electronics & Telecom,3,Database Management Systems,92.3,31.3,19.9,96.3,A+,Distinction
+20240209,Sakshi Jadhav,Computer Science,6,Software Engineering,52.0,5.1,9.8,42.9,C,Pass
+20240210,Zoya Kamble,Computer Science,4,Operating Systems,89.4,30.1,17.6,95.3,A+,Distinction
+20240211,Rakesh Pandey,Electronics & Telecom,6,Software Engineering,72.5,12.4,12.6,61.9,B,Second Class
+20240212,Shreya Pandey,Electronics & Telecom,3,Software Engineering,81.8,17.3,16.4,77.1,A,First Class
+20240213,Pallavi Verma,Information Technology,6,Database Management Systems,79.8,18.7,16.2,72.2,B,Second Class
+20240214,Pooja Patil,Civil,3,Database Management Systems,53.3,4.5,7.7,39.2,F,Fail
+20240215,Shreya Mane,Civil,6,Data Structures & Algorithms,83.8,23.8,16.6,89.4,A+,Distinction
+20240216,Varun Mane,Mechanical,5,Database Management Systems,74.3,16.9,14.2,69.8,B,Second Class
+20240217,Pranav Gupta,Mechanical,4,Database Management Systems,63.4,11.8,13.4,62.1,B,Second Class
+20240218,Rahul Sharma,Mechanical,5,Computer Networks,76.3,13.8,15.1,62.0,B,Second Class
+20240219,Gaurav Pandey,Civil,6,Computer Networks,95.1,26.9,19.8,91.3,A+,Distinction
+20240220,Rahul Deshmukh,Electronics & Telecom,6,Operating Systems,80.4,24.9,17.3,79.7,A,First Class
+20240221,Siddharth Singh,Computer Science,3,Software Engineering,80.6,24.7,14.2,85.6,A+,Distinction
+20240222,Nikhil Verma,Information Technology,3,Computer Networks,68.1,13.2,13.3,54.0,C,Pass
+20240223,Siddharth Gaikwad,Mechanical,6,Computer Networks,85.3,22.2,15.6,77.2,A,First Class
+20240224,Ananya Deshmukh,Civil,4,Software Engineering,90.3,24.7,15.7,91.5,A+,Distinction
+20240225,Shreya Gaikwad,Information Technology,6,Computer Networks,66.9,9.2,13.3,50.6,C,Pass
+20240226,Amit Chavan,Electronics & Telecom,3,Operating Systems,74.7,12.0,13.6,60.8,B,Second Class
+20240227,Harsh Mane,Mechanical,5,Database Management Systems,84.7,26.6,17.8,89.5,A+,Distinction
+20240228,Kavita Chavan,Electronics & Telecom,5,Software Engineering,77.3,22.9,15.7,79.5,A,First Class
+20240229,Sanket Wagh,Civil,5,Data Structures & Algorithms,64.9,15.2,14.2,60.7,B,Second Class
+20240230,Pooja Chavan,Electronics & Telecom,6,Database Management Systems,69.5,16.5,12.5,64.3,B,Second Class
+20240231,Pallavi Chavan,Electronics & Telecom,5,Database Management Systems,52.0,5.7,8.3,36.7,F,Fail
+20240232,Yash Pawar,Information Technology,5,Operating Systems,75.3,21.2,13.2,67.4,B,Second Class
+20240233,Kunal More,Mechanical,6,Software Engineering,92.5,26.5,19.2,94.6,A+,Distinction
+20240234,Kunal Deshmukh,Civil,6,Software Engineering,76.6,23.7,15.5,71.9,B,Second Class
+20240235,Siddharth Mane,Computer Science,4,Database Management Systems,68.9,13.2,11.1,53.4,C,Pass
+20240236,Rupesh Sawant,Information Technology,6,Data Structures & Algorithms,73.7,16.7,13.7,60.2,B,Second Class
+20240237,Tanvi Pawar,Information Technology,6,Operating Systems,91.8,26.9,18.4,85.1,A+,Distinction
+20240238,Rohit Deshmukh,Civil,3,Data Structures & Algorithms,94.0,31.6,18.1,93.6,A+,Distinction
+20240239,Harsh Wagh,Electronics & Telecom,6,Computer Networks,96.3,28.3,18.4,97.8,A+,Distinction
+20240240,Manish Jadhav,Electronics & Telecom,3,Database Management Systems,93.0,31.8,17.4,98.5,A+,Distinction
+20240241,Aarav Chavan,Electronics & Telecom,6,Software Engineering,70.4,15.9,12.2,62.0,B,Second Class
+20240242,Isha Singh,Computer Science,3,Data Structures & Algorithms,86.3,26.7,18.2,94.0,A+,Distinction
+20240243,Aditi Verma,Computer Science,3,Data Structures & Algorithms,78.1,20.6,15.8,80.3,A,First Class
+20240244,Pooja Patil,Mechanical,6,Database Management Systems,80.9,19.1,16.4,70.0,B,Second Class
+20240245,Rahul Verma,Civil,5,Software Engineering,81.9,20.7,15.0,73.5,B,Second Class
+20240246,Isha Mane,Computer Science,6,Operating Systems,67.4,11.7,12.6,59.6,C,Pass
+20240247,Kavita Wagh,Civil,6,Data Structures & Algorithms,100.0,31.2,20.0,98.5,A+,Distinction
+20240248,Riya Wagh,Mechanical,4,Operating Systems,74.5,14.5,13.6,68.8,B,Second Class
+20240249,Rakesh Jadhav,Mechanical,3,Software Engineering,70.6,15.6,13.4,61.8,B,Second Class
+20240250,Pranav Sharma,Electronics & Telecom,3,Computer Networks,82.4,27.7,17.5,83.1,A,First Class
+20240251,Priya Bhosale,Civil,3,Data Structures & Algorithms,67.3,9.3,12.8,54.3,C,Pass
+20240252,Varun Sharma,Electronics & Telecom,5,Data Structures & Algorithms,59.0,9.9,11.6,52.8,C,Pass
+20240253,Varun Verma,Civil,4,Computer Networks,92.5,29.6,19.6,94.6,A+,Distinction
+20240254,Manish More,Electronics & Telecom,5,Operating Systems,75.8,18.4,12.8,75.4,A,First Class
+20240255,Varun Shinde,Computer Science,5,Operating Systems,72.9,15.6,12.5,58.6,C,Pass
+20240256,Pranav Kadam,Civil,6,Operating Systems,58.9,8.3,10.0,50.5,C,Pass
+20240257,Vikram Kadam,Electronics & Telecom,5,Computer Networks,96.0,31.1,19.2,94.7,A+,Distinction
+20240258,Rohit Gaikwad,Computer Science,6,Database Management Systems,92.4,29.7,19.1,89.7,A+,Distinction
+20240259,Amit Deshmukh,Information Technology,3,Computer Networks,63.1,7.8,9.3,41.6,C,Pass
+20240260,Neha Mane,Mechanical,5,Data Structures & Algorithms,82.6,21.3,16.3,78.2,A,First Class
+20240261,Vikram Chavan,Information Technology,6,Data Structures & Algorithms,59.9,4.5,10.3,38.9,F,Fail
+20240262,Yash Wagh,Computer Science,3,Data Structures & Algorithms,72.2,18.7,14.4,65.4,B,Second Class
+20240263,Rohit Singh,Mechanical,3,Operating Systems,92.8,30.9,17.7,98.5,A+,Distinction
+20240264,Rakesh Deshmukh,Information Technology,3,Computer Networks,71.4,14.6,11.5,53.9,C,Pass
+20240265,Karan Deshmukh,Mechanical,6,Operating Systems,83.6,19.8,14.2,75.5,A,First Class
+20240266,Amit Verma,Computer Science,6,Operating Systems,52.0,5.3,10.7,45.2,C,Pass
+20240267,Pallavi Patil,Computer Science,5,Data Structures & Algorithms,94.8,30.9,20.0,98.5,A+,Distinction
+20240268,Sanket Deshmukh,Electronics & Telecom,4,Software Engineering,70.4,10.7,12.2,61.6,B,Second Class
+20240269,Rohan Bhosale,Computer Science,3,Software Engineering,82.5,24.9,14.7,77.7,A,First Class
+20240270,Atul Shinde,Civil,6,Operating Systems,53.1,4.8,11.1,39.8,F,Fail
+20240271,Rohit Kadam,Mechanical,6,Database Management Systems,84.9,23.0,14.8,81.9,A,First Class
+20240272,Pooja Deshmukh,Information Technology,5,Database Management Systems,75.1,14.6,12.5,61.7,B,Second Class
+20240273,Sakshi Kulkarni,Information Technology,3,Operating Systems,77.4,16.5,12.9,61.3,B,Second Class
+20240274,Sneha Kamble,Civil,6,Data Structures & Algorithms,54.3,4.7,7.6,38.5,F,Fail
+20240275,Riya Bhosale,Information Technology,5,Computer Networks,64.3,14.9,13.8,65.7,B,Second Class
+20240276,Pooja Pandey,Civil,4,Computer Networks,58.5,8.7,9.5,40.8,C,Pass
+20240277,Karan Wagh,Electronics & Telecom,6,Operating Systems,68.0,17.6,12.1,59.9,C,Pass
+20240278,Vikram Gupta,Civil,4,Computer Networks,56.7,7.0,11.7,42.4,C,Pass
+20240279,Meera Bhosale,Electronics & Telecom,6,Operating Systems,77.8,16.1,15.1,70.0,B,Second Class
+20240280,Rakesh Shinde,Civil,4,Computer Networks,75.4,12.8,15.5,61.0,B,Second Class
+20240281,Vikram Pandey,Computer Science,5,Computer Networks,71.2,11.8,12.3,63.9,B,Second Class
+20240282,Mayur Pandey,Civil,4,Software Engineering,60.4,4.8,12.0,39.9,F,Fail
+20240283,Rahul Deshmukh,Mechanical,6,Database Management Systems,76.4,21.7,15.6,78.6,A,First Class
+20240284,Sameer Deshmukh,Mechanical,6,Software Engineering,71.5,15.2,15.0,67.4,B,Second Class
+20240285,Manish Patil,Electronics & Telecom,3,Data Structures & Algorithms,88.4,25.5,16.8,88.8,A+,Distinction
+20240286,Amit Pandey,Mechanical,5,Computer Networks,53.4,7.0,8.3,43.7,C,Pass
+20240287,Siddharth Pandey,Civil,4,Computer Networks,69.8,14.5,13.7,64.5,B,Second Class
+20240288,Isha More,Information Technology,6,Data Structures & Algorithms,74.0,12.3,11.7,63.8,B,Second Class
+20240289,Isha More,Electronics & Telecom,5,Computer Networks,86.9,26.0,16.5,80.8,A,First Class
+20240290,Suresh Shinde,Information Technology,5,Data Structures & Algorithms,81.4,26.7,17.8,88.1,A+,Distinction
+20240291,Karan Verma,Civil,4,Software Engineering,62.9,8.5,13.0,46.9,C,Pass
+20240292,Sanket Gaikwad,Computer Science,6,Computer Networks,58.6,4.8,8.8,41.6,C,Pass
+20240293,Sameer Chavan,Computer Science,4,Operating Systems,90.2,25.1,15.8,80.6,A,First Class
+20240294,Manish Gaikwad,Electronics & Telecom,5,Database Management Systems,69.8,16.8,14.7,66.0,B,Second Class
+20240295,Riya Gupta,Mechanical,6,Software Engineering,57.8,7.2,10.0,39.4,F,Fail
+20240296,Rakesh Gupta,Civil,3,Database Management Systems,63.8,12.8,10.3,52.2,C,Pass
+20240297,Isha Mane,Mechanical,6,Software Engineering,59.2,7.9,9.2,46.7,C,Pass
+20240298,Kavita Kadam,Computer Science,6,Operating Systems,58.1,7.9,10.1,38.9,F,Fail
+20240299,Rohit Chavan,Mechanical,4,Database Management Systems,95.1,26.8,18.6,93.0,A+,Distinction
+20240300,Vikram Wagh,Mechanical,6,Database Management Systems,52.0,6.3,10.2,37.5,F,Fail
+20240301,Priya Verma,Civil,5,Database Management Systems,87.5,25.9,18.3,88.2,A+,Distinction
+20240302,Yash Kulkarni,Civil,3,Operating Systems,91.3,25.7,17.3,93.3,A+,Distinction
+20240303,Amit Kamble,Civil,4,Computer Networks,65.0,6.9,12.3,46.1,C,Pass
+20240304,Amit Kamble,Electronics & Telecom,5,Data Structures & Algorithms,80.8,16.3,16.1,67.5,B,Second Class
+20240305,Rupesh More,Civil,6,Database Management Systems,84.5,21.3,17.4,84.6,A,First Class
+20240306,Pallavi More,Civil,5,Software Engineering,74.0,19.1,15.0,67.7,B,Second Class
+20240307,Priya Mane,Information Technology,4,Computer Networks,99.6,29.7,20.0,94.7,A+,Distinction
+20240308,Harsh Verma,Computer Science,5,Database Management Systems,88.4,25.3,17.3,88.1,A+,Distinction
+20240309,Priya Wagh,Mechanical,6,Data Structures & Algorithms,86.6,21.7,14.9,79.7,A,First Class
+20240310,Priya More,Mechanical,6,Operating Systems,84.4,20.3,17.4,73.3,B,Second Class
+20240311,Tanvi More,Information Technology,6,Database Management Systems,98.9,31.1,19.7,98.5,A+,Distinction
+20240312,Rahul Shinde,Civil,4,Software Engineering,93.8,27.9,20.0,98.5,A+,Distinction
+20240313,Amit Kulkarni,Mechanical,3,Data Structures & Algorithms,86.7,30.0,17.4,98.5,A+,Distinction
+20240314,Sneha Sharma,Computer Science,5,Database Management Systems,96.1,28.5,17.3,92.5,A+,Distinction
+20240315,Deepak More,Computer Science,3,Computer Networks,83.9,21.5,17.1,79.0,A,First Class
+20240316,Deepak Kulkarni,Information Technology,4,Computer Networks,60.2,6.2,10.5,43.5,C,Pass
+20240317,Aarav Shinde,Information Technology,6,Database Management Systems,70.1,17.4,11.7,68.1,B,Second Class
+20240318,Divya Shinde,Electronics & Telecom,5,Database Management Systems,75.7,14.7,15.4,68.3,B,Second Class
+20240319,Isha Deshmukh,Civil,3,Software Engineering,80.3,22.2,16.5,80.5,A,First Class
+20240320,Isha Wagh,Civil,6,Database Management Systems,52.6,6.4,10.2,42.1,C,Pass
+20240321,Sameer More,Mechanical,5,Database Management Systems,67.6,10.9,11.2,55.5,C,Pass
+20240322,Kunal Pawar,Information Technology,5,Database Management Systems,76.2,18.5,15.5,68.5,B,Second Class
+20240323,Ananya Verma,Mechanical,6,Data Structures & Algorithms,67.4,10.8,10.4,58.6,C,Pass
+20240324,Aarav More,Electronics & Telecom,4,Computer Networks,90.6,28.1,17.5,94.2,A+,Distinction
+20240325,Varun Deshmukh,Information Technology,3,Data Structures & Algorithms,58.5,11.3,9.0,52.6,C,Pass
+20240326,Yash Pawar,Civil,6,Computer Networks,76.6,23.7,15.4,79.6,A,First Class
+20240327,Priya Deshmukh,Electronics & Telecom,3,Software Engineering,99.5,29.8,18.3,96.1,A+,Distinction
+20240328,Rupesh Deshmukh,Electronics & Telecom,6,Database Management Systems,52.0,5.6,8.8,37.7,F,Fail
+20240329,Kunal Patil,Electronics & Telecom,4,Data Structures & Algorithms,52.0,4.4,6.9,35.1,F,Fail
+20240330,Rohit Mane,Civil,5,Database Management Systems,74.2,14.4,15.2,68.3,B,Second Class
+20240331,Gaurav Chavan,Electronics & Telecom,6,Operating Systems,72.5,18.7,15.8,72.0,B,Second Class
+20240332,Vikram Kamble,Civil,5,Data Structures & Algorithms,76.4,18.0,13.9,66.0,B,Second Class
+20240333,Divya Pandey,Information Technology,4,Software Engineering,61.5,4.1,8.4,34.0,F,Fail
+20240334,Sakshi Bhosale,Computer Science,4,Data Structures & Algorithms,84.0,19.5,16.8,76.2,A,First Class
+20240335,Riya Verma,Mechanical,5,Operating Systems,89.3,27.1,16.2,91.1,A+,Distinction
+20240336,Ananya Gaikwad,Computer Science,3,Computer Networks,57.7,5.9,9.1,46.4,C,Pass
+20240337,Riya Deshmukh,Civil,6,Data Structures & Algorithms,66.8,14.3,13.6,63.5,B,Second Class
+20240338,Pooja Kamble,Electronics & Telecom,6,Database Management Systems,85.2,24.5,17.9,80.2,A,First Class
+20240339,Shreya Chavan,Computer Science,5,Data Structures & Algorithms,85.1,30.6,18.1,97.7,A+,Distinction
+20240340,Rakesh Kulkarni,Computer Science,4,Computer Networks,68.0,17.8,15.1,69.4,B,Second Class
+20240341,Deepak Patil,Computer Science,6,Operating Systems,77.6,16.8,14.8,69.3,B,Second Class
+20240342,Sanket Deshmukh,Civil,3,Computer Networks,75.7,22.5,14.1,79.8,A,First Class
+20240343,Sanket Shinde,Electronics & Telecom,6,Operating Systems,71.9,10.5,11.4,59.5,C,Pass
+20240344,Divya Jadhav,Information Technology,4,Computer Networks,72.4,17.0,13.9,72.8,B,Second Class
+20240345,Neha Kamble,Electronics & Telecom,6,Operating Systems,82.7,27.9,17.9,85.5,A+,Distinction
+20240346,Kunal Patil,Computer Science,5,Database Management Systems,55.3,6.6,9.1,41.5,C,Pass
+20240347,Rakesh Singh,Computer Science,3,Computer Networks,90.1,27.9,18.1,86.0,A+,Distinction
+20240348,Divya Jadhav,Information Technology,3,Data Structures & Algorithms,96.1,27.3,17.3,97.5,A+,Distinction
+20240349,Sakshi Deshmukh,Civil,5,Data Structures & Algorithms,52.0,4.6,10.5,37.8,F,Fail
+20240350,Harsh Deshmukh,Electronics & Telecom,3,Data Structures & Algorithms,85.6,30.4,19.2,92.9,A+,Distinction
+20240351,Sanket Sawant,Information Technology,6,Computer Networks,57.8,8.8,9.1,42.1,C,Pass
+20240352,Isha Patil,Civil,4,Operating Systems,81.4,18.0,15.2,67.0,B,Second Class
+20240353,Sameer Jadhav,Mechanical,4,Software Engineering,73.4,11.0,13.3,52.0,C,Pass
+20240354,Sameer More,Mechanical,6,Operating Systems,91.7,29.6,17.9,89.9,A+,Distinction
+20240355,Riya Gupta,Computer Science,3,Operating Systems,65.7,5.6,11.3,50.5,C,Pass
+20240356,Nikhil Gaikwad,Information Technology,4,Database Management Systems,71.2,11.5,14.5,53.2,C,Pass
+20240357,Nikhil Pandey,Mechanical,5,Database Management Systems,64.0,8.9,12.6,54.0,C,Pass
+20240358,Rupesh Chavan,Electronics & Telecom,4,Software Engineering,98.4,30.6,20.0,98.5,A+,Distinction
+20240359,Manish Pawar,Computer Science,6,Data Structures & Algorithms,54.9,6.5,8.5,40.9,C,Pass
+20240360,Aarav Shinde,Civil,4,Database Management Systems,63.8,13.5,13.1,62.5,B,Second Class
+20240361,Ananya Chavan,Computer Science,4,Data Structures & Algorithms,94.7,27.7,20.0,93.5,A+,Distinction
+20240362,Sanket Pandey,Information Technology,5,Operating Systems,75.9,13.0,14.7,62.8,B,Second Class
+20240363,Vikram Shinde,Computer Science,5,Database Management Systems,86.8,22.6,16.2,85.2,A+,Distinction
+20240364,Rahul Jadhav,Computer Science,3,Software Engineering,79.0,15.0,16.4,62.5,B,Second Class
+20240365,Kunal Shinde,Civil,4,Software Engineering,59.6,6.9,9.7,38.3,F,Fail
+20240366,Rohit Shinde,Computer Science,3,Operating Systems,69.4,16.5,12.2,56.8,C,Pass
+20240367,Pranav Kulkarni,Information Technology,3,Computer Networks,71.6,16.3,12.2,62.4,B,Second Class
+20240368,Sameer More,Civil,6,Data Structures & Algorithms,92.9,27.2,18.6,96.2,A+,Distinction
+20240369,Nikhil Gaikwad,Mechanical,3,Data Structures & Algorithms,64.4,12.3,13.6,50.6,C,Pass
+20240370,Karan Bhosale,Computer Science,3,Software Engineering,100.0,30.4,19.2,98.5,A+,Distinction
+20240371,Varun Chavan,Mechanical,4,Software Engineering,85.2,28.9,15.6,84.4,A,First Class
+20240372,Mayur Wagh,Civil,5,Operating Systems,60.8,12.3,10.8,53.2,C,Pass
+20240373,Vikram Jadhav,Information Technology,5,Data Structures & Algorithms,69.2,16.0,13.7,64.9,B,Second Class
+20240374,Mayur Kulkarni,Information Technology,4,Database Management Systems,88.4,21.9,16.8,76.9,A,First Class
+20240375,Sanket Sawant,Mechanical,5,Data Structures & Algorithms,79.1,22.0,14.9,74.8,B,Second Class
+20240376,Kavita Kamble,Information Technology,5,Computer Networks,69.5,17.0,12.3,57.5,C,Pass
+20240377,Divya Deshmukh,Electronics & Telecom,6,Software Engineering,57.6,10.4,10.1,48.3,C,Pass
+20240378,Manish Sawant,Civil,4,Computer Networks,65.8,12.4,13.5,50.7,C,Pass
+20240379,Pallavi Mane,Civil,4,Data Structures & Algorithms,92.2,30.6,20.0,93.1,A+,Distinction
+20240380,Neha Sharma,Computer Science,3,Computer Networks,61.6,6.2,9.4,48.4,C,Pass
+20240381,Isha Gupta,Electronics & Telecom,5,Data Structures & Algorithms,59.9,6.4,10.6,49.5,C,Pass
+20240382,Zoya Kamble,Information Technology,6,Data Structures & Algorithms,66.3,15.6,12.9,64.6,B,Second Class
+20240383,Divya Kulkarni,Civil,3,Operating Systems,95.9,28.3,20.0,93.2,A+,Distinction
+20240384,Vikram Pandey,Civil,6,Data Structures & Algorithms,60.8,8.8,11.3,51.1,C,Pass
+20240385,Sanket Patil,Mechanical,5,Database Management Systems,57.2,5.4,8.9,38.7,F,Fail
+20240386,Rohan Pawar,Electronics & Telecom,5,Computer Networks,92.3,28.0,20.0,90.7,A+,Distinction
+20240387,Rakesh Kamble,Electronics & Telecom,5,Computer Networks,72.8,20.9,14.0,77.3,A,First Class
+20240388,Shreya Sawant,Civil,5,Data Structures & Algorithms,70.4,18.4,12.8,66.3,B,Second Class
+20240389,Harsh Mane,Civil,3,Database Management Systems,68.5,9.4,13.5,51.2,C,Pass
+20240390,Tanvi Patil,Electronics & Telecom,4,Operating Systems,69.5,14.3,12.5,66.3,B,Second Class
+20240391,Aditi Verma,Electronics & Telecom,6,Software Engineering,80.6,16.5,14.9,71.0,B,Second Class
+20240392,Rohit Gaikwad,Electronics & Telecom,3,Operating Systems,52.0,4.8,10.3,42.6,C,Pass
+20240393,Neha Verma,Computer Science,4,Operating Systems,81.4,22.2,17.3,86.5,A+,Distinction
+20240394,Aarav Sawant,Computer Science,4,Software Engineering,82.7,26.4,17.0,91.7,A+,Distinction
+20240395,Priya Wagh,Mechanical,5,Computer Networks,65.1,11.1,12.5,59.0,C,Pass
+20240396,Sanket Pandey,Information Technology,3,Software Engineering,100.0,32.0,20.0,98.5,A+,Distinction
+20240397,Kunal Gupta,Electronics & Telecom,5,Data Structures & Algorithms,72.0,17.5,12.8,63.3,B,Second Class
+20240398,Priya Singh,Electronics & Telecom,4,Database Management Systems,71.9,18.5,12.0,71.3,B,Second Class
+20240399,Kunal Bhosale,Electronics & Telecom,4,Data Structures & Algorithms,89.5,22.4,16.2,81.7,A,First Class
+20240400,Sameer Patil,Civil,4,Operating Systems,79.7,24.3,15.9,84.5,A,First Class
+20240401,Rohit Mane,Electronics & Telecom,4,Software Engineering,56.4,9.1,8.7,41.2,C,Pass
+20240402,Siddharth Gaikwad,Electronics & Telecom,3,Database Management Systems,73.5,13.9,12.7,65.9,B,Second Class
+20240403,Rohan More,Electronics & Telecom,5,Computer Networks,88.6,27.8,19.1,93.0,A+,Distinction
+20240404,Meera Deshmukh,Mechanical,4,Software Engineering,63.3,7.4,11.2,46.6,C,Pass
+20240405,Isha Jadhav,Computer Science,5,Computer Networks,100.0,31.6,20.0,97.5,A+,Distinction
+20240406,Kavita Deshmukh,Mechanical,5,Database Management Systems,60.9,12.8,11.2,49.4,C,Pass
+20240407,Karan Pandey,Computer Science,6,Data Structures & Algorithms,59.6,7.6,10.2,44.5,C,Pass
+20240408,Varun Bhosale,Information Technology,3,Software Engineering,61.5,9.6,9.1,45.4,C,Pass
+20240409,Zoya Sharma,Information Technology,3,Database Management Systems,70.5,10.3,11.8,49.7,C,Pass
+20240410,Yash Pandey,Electronics & Telecom,4,Data Structures & Algorithms,84.9,27.1,16.1,89.8,A+,Distinction
+20240411,Kunal Mane,Electronics & Telecom,6,Database Management Systems,75.5,13.6,13.2,58.5,C,Pass
+20240412,Sanket Chavan,Computer Science,4,Database Management Systems,56.3,9.9,10.3,41.7,C,Pass
+20240413,Amit Bhosale,Electronics & Telecom,3,Software Engineering,97.5,31.9,20.0,95.0,A+,Distinction
+20240414,Gaurav Wagh,Mechanical,6,Data Structures & Algorithms,76.7,19.3,13.3,73.3,B,Second Class
+20240415,Aarav Pawar,Mechanical,3,Software Engineering,68.0,11.6,10.9,59.5,C,Pass
+20240416,Divya Mane,Civil,3,Operating Systems,53.8,7.2,8.3,36.5,F,Fail
+20240417,Pranav Mane,Computer Science,5,Computer Networks,59.9,12.3,11.1,48.2,C,Pass
+20240418,Varun Shinde,Computer Science,3,Data Structures & Algorithms,88.6,22.8,18.4,87.3,A+,Distinction
+20240419,Isha Deshmukh,Civil,3,Data Structures & Algorithms,93.5,29.3,18.4,98.5,A+,Distinction
+20240420,Pranav Kamble,Information Technology,3,Database Management Systems,95.7,28.5,18.3,97.6,A+,Distinction
+20240421,Sneha Kulkarni,Information Technology,3,Data Structures & Algorithms,91.8,27.9,16.9,89.4,A+,Distinction
+20240422,Suresh Gupta,Electronics & Telecom,3,Operating Systems,82.6,26.8,16.2,91.7,A+,Distinction
+20240423,Priya Bhosale,Mechanical,6,Database Management Systems,63.3,7.2,9.3,52.0,C,Pass
+20240424,Karan Kulkarni,Mechanical,6,Software Engineering,77.2,23.0,14.7,74.7,B,Second Class
+20240425,Aditi Jadhav,Mechanical,6,Data Structures & Algorithms,89.7,28.9,16.2,93.2,A+,Distinction
+20240426,Aarav Mane,Civil,4,Operating Systems,79.0,18.5,15.4,71.6,B,Second Class
+20240427,Pooja Sawant,Electronics & Telecom,6,Database Management Systems,89.6,27.5,19.7,86.2,A+,Distinction
+20240428,Karan Mane,Mechanical,6,Database Management Systems,58.4,6.1,9.1,48.7,C,Pass
+20240429,Ananya Mane,Computer Science,6,Computer Networks,81.1,26.9,16.1,85.6,A+,Distinction
+20240430,Deepak Sawant,Mechanical,5,Data Structures & Algorithms,98.2,31.5,17.7,98.1,A+,Distinction
+20240431,Amit Kadam,Civil,3,Data Structures & Algorithms,94.3,26.2,18.9,97.7,A+,Distinction
+20240432,Siddharth Sharma,Mechanical,5,Operating Systems,93.2,27.1,19.7,91.2,A+,Distinction
+20240433,Meera Gupta,Mechanical,5,Computer Networks,64.3,7.2,10.1,44.8,C,Pass
+20240434,Rahul Kadam,Civil,5,Data Structures & Algorithms,52.1,5.3,7.6,39.9,F,Fail
+20240435,Shreya Kulkarni,Electronics & Telecom,4,Database Management Systems,66.0,7.4,10.3,52.8,C,Pass
+20240436,Mayur Shinde,Information Technology,6,Data Structures & Algorithms,97.4,29.9,19.7,98.5,A+,Distinction
+20240437,Suresh Kamble,Civil,4,Computer Networks,59.5,4.1,10.2,40.1,C,Pass
+20240438,Rupesh Sawant,Civil,4,Software Engineering,67.6,8.9,10.3,53.0,C,Pass
+20240439,Kunal Shinde,Civil,6,Computer Networks,100.0,31.4,20.0,98.5,A+,Distinction
+20240440,Rohan Pawar,Mechanical,4,Database Management Systems,75.1,15.6,15.0,64.0,B,Second Class
+20240441,Siddharth Shinde,Civil,4,Database Management Systems,67.4,9.9,12.8,60.1,B,Second Class
+20240442,Harsh Gaikwad,Civil,5,Data Structures & Algorithms,86.6,25.3,17.3,92.4,A+,Distinction
+20240443,Shreya Kadam,Electronics & Telecom,6,Data Structures & Algorithms,68.6,18.6,11.9,67.2,B,Second Class
+20240444,Mayur Singh,Computer Science,5,Operating Systems,54.4,8.1,10.9,40.3,C,Pass
+20240445,Manish Patil,Electronics & Telecom,6,Data Structures & Algorithms,82.8,21.3,16.2,74.6,B,Second Class
+20240446,Siddharth Bhosale,Computer Science,5,Data Structures & Algorithms,90.2,29.9,20.0,98.5,A+,Distinction
+20240447,Riya Kadam,Information Technology,3,Operating Systems,69.5,9.7,13.8,55.0,C,Pass
+20240448,Nikhil More,Civil,4,Database Management Systems,62.0,12.2,12.2,49.7,C,Pass
+20240449,Kavita Mane,Information Technology,6,Data Structures & Algorithms,73.4,16.0,12.3,65.3,B,Second Class
+20240450,Pranav Chavan,Electronics & Telecom,6,Database Management Systems,64.0,5.1,11.3,49.2,C,Pass
+20240451,Meera Pawar,Mechanical,5,Data Structures & Algorithms,83.6,26.0,15.5,79.6,A,First Class
+20240452,Atul Mane,Computer Science,6,Software Engineering,70.2,19.0,12.5,62.6,B,Second Class
+20240453,Rohan Shinde,Electronics & Telecom,5,Database Management Systems,94.9,30.6,18.9,98.5,A+,Distinction
+20240454,Aarav Kulkarni,Electronics & Telecom,6,Database Management Systems,93.0,29.3,19.0,98.5,A+,Distinction
+20240455,Riya Bhosale,Information Technology,6,Operating Systems,73.4,19.1,15.8,75.6,A,First Class
+20240456,Sakshi Mane,Civil,6,Computer Networks,63.7,5.2,9.6,44.0,C,Pass
+20240457,Divya Gaikwad,Civil,3,Data Structures & Algorithms,66.0,9.9,10.7,54.3,C,Pass
+20240458,Divya Sharma,Civil,6,Data Structures & Algorithms,79.5,24.9,15.7,78.7,A,First Class
+20240459,Deepak Deshmukh,Information Technology,4,Operating Systems,78.8,19.6,14.0,69.2,B,Second Class
+20240460,Sameer Kamble,Mechanical,6,Operating Systems,59.1,4.5,10.2,43.4,C,Pass
+20240461,Meera Deshmukh,Civil,3,Data Structures & Algorithms,69.7,14.0,12.1,62.4,B,Second Class
+20240462,Kunal Deshmukh,Electronics & Telecom,6,Computer Networks,73.8,15.1,13.6,64.8,B,Second Class
+20240463,Harsh Bhosale,Civil,5,Database Management Systems,73.5,12.3,15.2,67.3,B,Second Class
+20240464,Sakshi Chavan,Civil,4,Data Structures & Algorithms,58.5,5.2,9.6,42.1,C,Pass
+20240465,Deepak Pawar,Computer Science,5,Database Management Systems,74.3,15.6,13.9,60.7,B,Second Class
+20240466,Nikhil Gupta,Electronics & Telecom,4,Data Structures & Algorithms,67.6,9.1,13.4,58.8,C,Pass
+20240467,Siddharth Kamble,Civil,3,Operating Systems,78.1,22.8,14.1,77.5,A,First Class
+20240468,Rohan More,Computer Science,4,Data Structures & Algorithms,60.0,12.0,9.9,50.7,C,Pass
+20240469,Rohan Gupta,Electronics & Telecom,4,Software Engineering,82.9,19.9,17.6,73.4,B,Second Class
+20240470,Riya Verma,Computer Science,6,Operating Systems,82.8,27.5,17.6,92.8,A+,Distinction
+20240471,Tanvi Kamble,Electronics & Telecom,5,Computer Networks,72.1,19.4,14.4,74.4,B,Second Class
+20240472,Harsh Kadam,Computer Science,5,Data Structures & Algorithms,90.6,24.4,18.9,90.1,A+,Distinction
+20240473,Rupesh Pandey,Mechanical,4,Data Structures & Algorithms,78.0,19.4,16.9,74.2,B,Second Class
+20240474,Isha More,Mechanical,4,Software Engineering,81.1,24.5,15.9,81.6,A,First Class
+20240475,Sanket More,Civil,3,Database Management Systems,93.9,27.7,18.9,89.2,A+,Distinction
+20240476,Yash Jadhav,Mechanical,4,Database Management Systems,79.0,19.9,16.6,70.4,B,Second Class
+20240477,Varun More,Information Technology,4,Computer Networks,61.0,10.5,10.0,51.9,C,Pass
+20240478,Zoya More,Mechanical,6,Computer Networks,83.0,28.7,17.5,83.4,A,First Class
+20240479,Zoya Singh,Electronics & Telecom,4,Computer Networks,79.2,22.3,16.1,82.7,A,First Class
+20240480,Zoya Singh,Mechanical,4,Software Engineering,76.7,15.4,13.6,70.1,B,Second Class
+20240481,Kunal Chavan,Civil,4,Computer Networks,55.3,8.6,10.5,41.0,C,Pass
+20240482,Kavita Gaikwad,Electronics & Telecom,3,Database Management Systems,69.2,15.6,11.5,63.4,B,Second Class
+20240483,Varun Sharma,Civil,4,Computer Networks,52.0,4.6,9.2,32.7,F,Fail
+20240484,Yash Patil,Civil,4,Data Structures & Algorithms,69.0,8.7,12.2,51.6,C,Pass
+20240485,Pallavi Chavan,Electronics & Telecom,3,Database Management Systems,81.2,16.6,16.5,67.5,B,Second Class
+20240486,Shreya Gupta,Computer Science,4,Software Engineering,77.9,22.5,16.2,75.6,A,First Class
+20240487,Tanvi Gupta,Civil,3,Database Management Systems,64.6,14.6,10.2,56.8,C,Pass
+20240488,Yash Wagh,Computer Science,3,Database Management Systems,76.2,17.3,12.5,71.1,B,Second Class
+20240489,Yash Kulkarni,Information Technology,6,Database Management Systems,91.8,29.3,16.4,98.5,A+,Distinction
+20240490,Sneha Mane,Mechanical,5,Data Structures & Algorithms,81.9,23.5,17.8,82.0,A,First Class
+20240491,Sameer More,Civil,3,Computer Networks,60.5,7.7,9.6,50.5,C,Pass
+20240492,Rahul Gupta,Civil,6,Operating Systems,66.4,9.3,12.9,54.2,C,Pass
+20240493,Gaurav Mane,Information Technology,6,Database Management Systems,79.8,23.3,15.1,73.8,B,Second Class
+20240494,Rupesh Singh,Electronics & Telecom,6,Software Engineering,66.4,14.2,13.1,63.0,B,Second Class
+20240495,Shreya Kadam,Civil,6,Database Management Systems,71.1,14.4,12.2,58.3,C,Pass
+20240496,Rohit Bhosale,Computer Science,3,Database Management Systems,76.4,16.5,12.9,62.6,B,Second Class
+20240497,Sanket Shinde,Civil,3,Database Management Systems,73.1,14.9,14.8,69.4,B,Second Class
+20240498,Varun Gupta,Mechanical,3,Data Structures & Algorithms,64.0,11.4,12.1,57.1,C,Pass
+20240499,Sanket Gupta,Civil,5,Software Engineering,62.3,5.6,9.4,43.4,C,Pass
+20240500,Aarav Sharma,Civil,5,Database Management Systems,58.5,4.9,10.0,37.7,F,Fail
+20240501,Karan Patil,Electronics & Telecom,4,Data Structures & Algorithms,87.4,31.3,17.0,92.3,A+,Distinction
+20240502,Sanket Bhosale,Civil,4,Software Engineering,59.4,4.4,11.7,43.5,C,Pass
+20240503,Siddharth Pandey,Electronics & Telecom,5,Operating Systems,71.9,10.3,12.6,55.2,C,Pass
+20240504,Aarav Singh,Computer Science,6,Software Engineering,53.0,7.0,8.5,46.5,C,Pass
+20240505,Yash Singh,Civil,5,Computer Networks,94.6,31.0,20.0,98.5,A+,Distinction
+20240506,Tanvi Kamble,Civil,3,Computer Networks,53.3,7.3,10.0,49.0,C,Pass
+20240507,Nikhil Shinde,Mechanical,5,Software Engineering,79.9,19.0,14.2,69.5,B,Second Class
+20240508,Sanket Shinde,Information Technology,4,Computer Networks,63.5,12.8,12.1,51.0,C,Pass
+20240509,Mayur Sawant,Computer Science,4,Database Management Systems,85.2,28.4,16.0,84.7,A,First Class
+20240510,Meera More,Computer Science,3,Data Structures & Algorithms,94.7,29.8,19.5,98.5,A+,Distinction
+20240511,Manish Patil,Mechanical,5,Software Engineering,74.4,12.8,15.0,64.0,B,Second Class
+20240512,Priya Sawant,Computer Science,5,Computer Networks,65.6,10.2,10.0,55.5,C,Pass
+20240513,Varun Kadam,Information Technology,5,Computer Networks,93.9,28.1,18.4,88.6,A+,Distinction
+20240514,Zoya Kamble,Electronics & Telecom,3,Data Structures & Algorithms,80.3,22.9,14.1,75.5,A,First Class
+20240515,Pranav Gaikwad,Civil,5,Database Management Systems,73.5,11.5,12.6,54.4,C,Pass
+20240516,Sneha Sharma,Mechanical,5,Operating Systems,85.7,27.9,15.9,82.6,A,First Class
+20240517,Pallavi Verma,Information Technology,5,Database Management Systems,83.1,19.5,14.5,79.0,A,First Class
+20240518,Isha Sawant,Information Technology,4,Computer Networks,83.2,18.0,17.0,75.5,A,First Class
+20240519,Riya Sawant,Electronics & Telecom,5,Software Engineering,82.1,28.0,15.0,80.7,A,First Class
+20240520,Neha Singh,Mechanical,3,Computer Networks,81.0,24.8,15.5,82.2,A,First Class
+20240521,Pranav More,Information Technology,6,Data Structures & Algorithms,72.3,13.8,13.7,63.2,B,Second Class
+20240522,Manish Gaikwad,Electronics & Telecom,5,Operating Systems,81.9,22.8,16.9,86.0,A+,Distinction
+20240523,Sameer Gupta,Electronics & Telecom,6,Database Management Systems,92.0,28.3,20.0,93.7,A+,Distinction
+20240524,Meera Pandey,Mechanical,3,Data Structures & Algorithms,57.6,8.5,9.5,42.2,C,Pass
+20240525,Priya Gupta,Mechanical,5,Computer Networks,93.4,25.9,19.2,92.0,A+,Distinction
+20240526,Suresh Wagh,Computer Science,4,Data Structures & Algorithms,56.3,7.5,9.0,46.2,C,Pass
+20240527,Deepak Sharma,Computer Science,6,Data Structures & Algorithms,66.4,6.7,11.4,42.3,C,Pass
+20240528,Sanket Mane,Information Technology,3,Operating Systems,73.3,21.3,16.1,72.6,B,Second Class
+20240529,Nikhil Verma,Electronics & Telecom,6,Database Management Systems,66.2,7.7,9.7,50.4,C,Pass
+20240530,Riya Sawant,Mechanical,5,Software Engineering,80.7,16.5,15.8,66.6,B,Second Class
+20240531,Kunal Kamble,Civil,6,Software Engineering,81.3,21.9,17.4,79.4,A,First Class
+20240532,Nikhil Deshmukh,Mechanical,5,Operating Systems,66.3,15.5,10.6,59.1,C,Pass
+20240533,Harsh More,Electronics & Telecom,6,Software Engineering,62.7,4.2,12.3,44.2,C,Pass
+20240534,Aarav Wagh,Electronics & Telecom,4,Data Structures & Algorithms,72.2,19.3,15.5,69.7,B,Second Class
+20240535,Pooja Gaikwad,Mechanical,6,Database Management Systems,64.8,11.4,10.8,56.8,C,Pass
+20240536,Meera Singh,Electronics & Telecom,5,Computer Networks,56.2,9.3,8.7,39.3,F,Fail
+20240537,Tanvi Gupta,Mechanical,5,Software Engineering,72.2,17.8,12.4,72.5,B,Second Class
+20240538,Aditi Gaikwad,Information Technology,5,Operating Systems,59.6,7.5,8.5,38.1,F,Fail
+20240539,Aarav Sawant,Computer Science,5,Computer Networks,72.7,12.7,15.2,61.8,B,Second Class
+20240540,Amit Shinde,Information Technology,4,Data Structures & Algorithms,64.5,11.5,11.9,49.7,C,Pass
+20240541,Pranav Bhosale,Information Technology,3,Database Management Systems,78.4,14.8,13.4,72.8,B,Second Class
+20240542,Mayur Kamble,Information Technology,4,Computer Networks,78.3,14.9,16.1,63.6,B,Second Class
+20240543,Amit Kadam,Civil,3,Operating Systems,71.4,17.5,13.1,59.5,C,Pass
+20240544,Neha Kulkarni,Computer Science,6,Operating Systems,60.9,4.4,10.6,41.0,C,Pass
+20240545,Pooja Chavan,Information Technology,6,Software Engineering,66.0,8.3,10.6,49.6,C,Pass
+20240546,Meera Shinde,Information Technology,3,Operating Systems,84.2,22.0,17.4,75.8,A,First Class
+20240547,Nikhil Shinde,Civil,5,Computer Networks,76.8,24.5,14.9,81.7,A,First Class
+20240548,Pranav Patil,Mechanical,6,Software Engineering,70.4,12.3,11.6,53.1,C,Pass
+20240549,Rohit Shinde,Mechanical,5,Software Engineering,92.5,29.6,16.8,88.9,A+,Distinction
+20240550,Rahul Singh,Civil,5,Computer Networks,57.8,4.0,9.3,35.0,F,Fail

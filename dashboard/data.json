@@ -1,0 +1,2236 @@
+{
+  "kpis": {
+    "total_records": 550,
+    "overall_avg_score": 68.84,
+    "overall_avg_attendance": 75.23,
+    "overall_pass_rate": 95.1,
+    "corr_attendance_score": 0.95,
+    "corr_study_score": 0.97,
+    "at_risk_count": 70
+  },
+  "department_summary": [
+    {
+      "department": "Electronics & Telecom",
+      "total_students": 120,
+      "avg_attendance": 75.73,
+      "avg_study_hours": 18.3,
+      "avg_exam_score": 70.6,
+      "pass_rate_pct": 95.8,
+      "distinction_count": 31
+    },
+    {
+      "department": "Mechanical",
+      "total_students": 115,
+      "avg_attendance": 76.01,
+      "avg_study_hours": 18.2,
+      "avg_exam_score": 69.98,
+      "pass_rate_pct": 97.4,
+      "distinction_count": 26
+    },
+    {
+      "department": "Information Technology",
+      "total_students": 92,
+      "avg_attendance": 76.36,
+      "avg_study_hours": 18.5,
+      "avg_exam_score": 69.3,
+      "pass_rate_pct": 95.7,
+      "distinction_count": 22
+    },
+    {
+      "department": "Computer Science",
+      "total_students": 97,
+      "avg_attendance": 75.14,
+      "avg_study_hours": 17.7,
+      "avg_exam_score": 68.73,
+      "pass_rate_pct": 96.9,
+      "distinction_count": 31
+    },
+    {
+      "department": "Civil",
+      "total_students": 126,
+      "avg_attendance": 73.28,
+      "avg_study_hours": 16.4,
+      "avg_exam_score": 65.85,
+      "pass_rate_pct": 90.5,
+      "distinction_count": 30
+    }
+  ],
+  "attendance_summary": [
+    {
+      "attendance_tier": "Tier 1: 85%-100% (High)",
+      "student_count": 137,
+      "avg_attendance": 91.87,
+      "avg_exam_score": 91.92,
+      "pass_rate_pct": 100.0
+    },
+    {
+      "attendance_tier": "Tier 2: 75%-84.9% (Standard)",
+      "student_count": 138,
+      "avg_attendance": 79.98,
+      "avg_exam_score": 76.42,
+      "pass_rate_pct": 100.0
+    },
+    {
+      "attendance_tier": "Tier 3: 65%-74.9% (Critical)",
+      "student_count": 136,
+      "avg_attendance": 70.31,
+      "avg_exam_score": 61.32,
+      "pass_rate_pct": 100.0
+    },
+    {
+      "attendance_tier": "Tier 4: <65% (Defaulter)",
+      "student_count": 139,
+      "avg_attendance": 58.93,
+      "avg_exam_score": 45.92,
+      "pass_rate_pct": 80.6
+    }
+  ],
+  "subject_summary": [
+    {
+      "subject": "Data Structures & Algorithms",
+      "total_assessments": 117,
+      "avg_assignment": 14.5,
+      "avg_exam_score": 71.29,
+      "fail_rate_pct": 5.1
+    },
+    {
+      "subject": "Operating Systems",
+      "total_assessments": 91,
+      "avg_assignment": 14.44,
+      "avg_exam_score": 69.9,
+      "fail_rate_pct": 4.4
+    },
+    {
+      "subject": "Database Management Systems",
+      "total_assessments": 115,
+      "avg_assignment": 14.02,
+      "avg_exam_score": 68.11,
+      "fail_rate_pct": 7.0
+    },
+    {
+      "subject": "Computer Networks",
+      "total_assessments": 125,
+      "avg_assignment": 14.08,
+      "avg_exam_score": 67.98,
+      "fail_rate_pct": 4.0
+    },
+    {
+      "subject": "Software Engineering",
+      "total_assessments": 102,
+      "avg_assignment": 13.88,
+      "avg_exam_score": 66.95,
+      "fail_rate_pct": 3.9
+    }
+  ],
+  "at_risk_students": [
+    {
+      "student_id": 20240006,
+      "student_name": "Meera More",
+      "department": "Civil",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 53.1,
+      "study_hours_per_week": 5.3,
+      "exam_score": 32.1,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240483,
+      "student_name": "Varun Sharma",
+      "department": "Civil",
+      "subject": "Computer Networks",
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 4.6,
+      "exam_score": 32.7,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240333,
+      "student_name": "Divya Pandey",
+      "department": "Information Technology",
+      "subject": "Software Engineering",
+      "attendance_percentage": 61.5,
+      "study_hours_per_week": 4.1,
+      "exam_score": 34.0,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240550,
+      "student_name": "Rahul Singh",
+      "department": "Civil",
+      "subject": "Computer Networks",
+      "attendance_percentage": 57.8,
+      "study_hours_per_week": 4.0,
+      "exam_score": 35.0,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240329,
+      "student_name": "Kunal Patil",
+      "department": "Electronics & Telecom",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 4.4,
+      "exam_score": 35.1,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240416,
+      "student_name": "Divya Mane",
+      "department": "Civil",
+      "subject": "Operating Systems",
+      "attendance_percentage": 53.8,
+      "study_hours_per_week": 7.2,
+      "exam_score": 36.5,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240231,
+      "student_name": "Pallavi Chavan",
+      "department": "Electronics & Telecom",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 5.7,
+      "exam_score": 36.7,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240063,
+      "student_name": "Deepak Wagh",
+      "department": "Computer Science",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 55.7,
+      "study_hours_per_week": 5.4,
+      "exam_score": 37.0,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240300,
+      "student_name": "Vikram Wagh",
+      "department": "Mechanical",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 6.3,
+      "exam_score": 37.5,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240500,
+      "student_name": "Aarav Sharma",
+      "department": "Civil",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 58.5,
+      "study_hours_per_week": 4.9,
+      "exam_score": 37.7,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240328,
+      "student_name": "Rupesh Deshmukh",
+      "department": "Electronics & Telecom",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 5.6,
+      "exam_score": 37.7,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240349,
+      "student_name": "Sakshi Deshmukh",
+      "department": "Civil",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 4.6,
+      "exam_score": 37.8,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240057,
+      "student_name": "Zoya Sawant",
+      "department": "Computer Science",
+      "subject": "Computer Networks",
+      "attendance_percentage": 55.3,
+      "study_hours_per_week": 6.2,
+      "exam_score": 37.9,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240538,
+      "student_name": "Aditi Gaikwad",
+      "department": "Information Technology",
+      "subject": "Operating Systems",
+      "attendance_percentage": 59.6,
+      "study_hours_per_week": 7.5,
+      "exam_score": 38.1,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240365,
+      "student_name": "Kunal Shinde",
+      "department": "Civil",
+      "subject": "Software Engineering",
+      "attendance_percentage": 59.6,
+      "study_hours_per_week": 6.9,
+      "exam_score": 38.3,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240274,
+      "student_name": "Sneha Kamble",
+      "department": "Civil",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 54.3,
+      "study_hours_per_week": 4.7,
+      "exam_score": 38.5,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240385,
+      "student_name": "Sanket Patil",
+      "department": "Mechanical",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 57.2,
+      "study_hours_per_week": 5.4,
+      "exam_score": 38.7,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240261,
+      "student_name": "Vikram Chavan",
+      "department": "Information Technology",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 59.9,
+      "study_hours_per_week": 4.5,
+      "exam_score": 38.9,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240298,
+      "student_name": "Kavita Kadam",
+      "department": "Computer Science",
+      "subject": "Operating Systems",
+      "attendance_percentage": 58.1,
+      "study_hours_per_week": 7.9,
+      "exam_score": 38.9,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240214,
+      "student_name": "Pooja Patil",
+      "department": "Civil",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 53.3,
+      "study_hours_per_week": 4.5,
+      "exam_score": 39.2,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240080,
+      "student_name": "Ananya Kadam",
+      "department": "Electronics & Telecom",
+      "subject": "Computer Networks",
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 6.9,
+      "exam_score": 39.2,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240536,
+      "student_name": "Meera Singh",
+      "department": "Electronics & Telecom",
+      "subject": "Computer Networks",
+      "attendance_percentage": 56.2,
+      "study_hours_per_week": 9.3,
+      "exam_score": 39.3,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240295,
+      "student_name": "Riya Gupta",
+      "department": "Mechanical",
+      "subject": "Software Engineering",
+      "attendance_percentage": 57.8,
+      "study_hours_per_week": 7.2,
+      "exam_score": 39.4,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240065,
+      "student_name": "Nikhil Deshmukh",
+      "department": "Information Technology",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 55.8,
+      "study_hours_per_week": 9.6,
+      "exam_score": 39.7,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240270,
+      "student_name": "Atul Shinde",
+      "department": "Civil",
+      "subject": "Operating Systems",
+      "attendance_percentage": 53.1,
+      "study_hours_per_week": 4.8,
+      "exam_score": 39.8,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240282,
+      "student_name": "Mayur Pandey",
+      "department": "Civil",
+      "subject": "Software Engineering",
+      "attendance_percentage": 60.4,
+      "study_hours_per_week": 4.8,
+      "exam_score": 39.9,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240434,
+      "student_name": "Rahul Kadam",
+      "department": "Civil",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 52.1,
+      "study_hours_per_week": 5.3,
+      "exam_score": 39.9,
+      "grade": "F"
+    },
+    {
+      "student_id": 20240023,
+      "student_name": "Sneha Wagh",
+      "department": "Mechanical",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 61.7,
+      "study_hours_per_week": 5.7,
+      "exam_score": 40.0,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240437,
+      "student_name": "Suresh Kamble",
+      "department": "Civil",
+      "subject": "Computer Networks",
+      "attendance_percentage": 59.5,
+      "study_hours_per_week": 4.1,
+      "exam_score": 40.1,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240444,
+      "student_name": "Mayur Singh",
+      "department": "Computer Science",
+      "subject": "Operating Systems",
+      "attendance_percentage": 54.4,
+      "study_hours_per_week": 8.1,
+      "exam_score": 40.3,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240144,
+      "student_name": "Neha Jadhav",
+      "department": "Electronics & Telecom",
+      "subject": "Operating Systems",
+      "attendance_percentage": 60.4,
+      "study_hours_per_week": 7.4,
+      "exam_score": 40.5,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240276,
+      "student_name": "Pooja Pandey",
+      "department": "Civil",
+      "subject": "Computer Networks",
+      "attendance_percentage": 58.5,
+      "study_hours_per_week": 8.7,
+      "exam_score": 40.8,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240153,
+      "student_name": "Yash Deshmukh",
+      "department": "Electronics & Telecom",
+      "subject": "Computer Networks",
+      "attendance_percentage": 55.1,
+      "study_hours_per_week": 5.1,
+      "exam_score": 40.9,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240359,
+      "student_name": "Manish Pawar",
+      "department": "Computer Science",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 54.9,
+      "study_hours_per_week": 6.5,
+      "exam_score": 40.9,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240544,
+      "student_name": "Neha Kulkarni",
+      "department": "Computer Science",
+      "subject": "Operating Systems",
+      "attendance_percentage": 60.9,
+      "study_hours_per_week": 4.4,
+      "exam_score": 41.0,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240481,
+      "student_name": "Kunal Chavan",
+      "department": "Civil",
+      "subject": "Computer Networks",
+      "attendance_percentage": 55.3,
+      "study_hours_per_week": 8.6,
+      "exam_score": 41.0,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240069,
+      "student_name": "Pallavi Patil",
+      "department": "Electronics & Telecom",
+      "subject": "Operating Systems",
+      "attendance_percentage": 60.7,
+      "study_hours_per_week": 5.9,
+      "exam_score": 41.2,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240401,
+      "student_name": "Rohit Mane",
+      "department": "Electronics & Telecom",
+      "subject": "Software Engineering",
+      "attendance_percentage": 56.4,
+      "study_hours_per_week": 9.1,
+      "exam_score": 41.2,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240346,
+      "student_name": "Kunal Patil",
+      "department": "Computer Science",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 55.3,
+      "study_hours_per_week": 6.6,
+      "exam_score": 41.5,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240259,
+      "student_name": "Amit Deshmukh",
+      "department": "Information Technology",
+      "subject": "Computer Networks",
+      "attendance_percentage": 63.1,
+      "study_hours_per_week": 7.8,
+      "exam_score": 41.6,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240292,
+      "student_name": "Sanket Gaikwad",
+      "department": "Computer Science",
+      "subject": "Computer Networks",
+      "attendance_percentage": 58.6,
+      "study_hours_per_week": 4.8,
+      "exam_score": 41.6,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240412,
+      "student_name": "Sanket Chavan",
+      "department": "Computer Science",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 56.3,
+      "study_hours_per_week": 9.9,
+      "exam_score": 41.7,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240043,
+      "student_name": "Tanvi More",
+      "department": "Electronics & Telecom",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 4.7,
+      "exam_score": 41.8,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240464,
+      "student_name": "Sakshi Chavan",
+      "department": "Civil",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 58.5,
+      "study_hours_per_week": 5.2,
+      "exam_score": 42.1,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240320,
+      "student_name": "Isha Wagh",
+      "department": "Civil",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 52.6,
+      "study_hours_per_week": 6.4,
+      "exam_score": 42.1,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240351,
+      "student_name": "Sanket Sawant",
+      "department": "Information Technology",
+      "subject": "Computer Networks",
+      "attendance_percentage": 57.8,
+      "study_hours_per_week": 8.8,
+      "exam_score": 42.1,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240524,
+      "student_name": "Meera Pandey",
+      "department": "Mechanical",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 57.6,
+      "study_hours_per_week": 8.5,
+      "exam_score": 42.2,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240096,
+      "student_name": "Kunal Verma",
+      "department": "Computer Science",
+      "subject": "Software Engineering",
+      "attendance_percentage": 54.7,
+      "study_hours_per_week": 4.4,
+      "exam_score": 42.3,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240527,
+      "student_name": "Deepak Sharma",
+      "department": "Computer Science",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 66.4,
+      "study_hours_per_week": 6.7,
+      "exam_score": 42.3,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240278,
+      "student_name": "Vikram Gupta",
+      "department": "Civil",
+      "subject": "Computer Networks",
+      "attendance_percentage": 56.7,
+      "study_hours_per_week": 7.0,
+      "exam_score": 42.4,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240081,
+      "student_name": "Rohan Gaikwad",
+      "department": "Information Technology",
+      "subject": "Computer Networks",
+      "attendance_percentage": 53.2,
+      "study_hours_per_week": 7.2,
+      "exam_score": 42.5,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240392,
+      "student_name": "Rohit Gaikwad",
+      "department": "Electronics & Telecom",
+      "subject": "Operating Systems",
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 4.8,
+      "exam_score": 42.6,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240106,
+      "student_name": "Deepak Wagh",
+      "department": "Information Technology",
+      "subject": "Computer Networks",
+      "attendance_percentage": 59.0,
+      "study_hours_per_week": 8.7,
+      "exam_score": 42.7,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240209,
+      "student_name": "Sakshi Jadhav",
+      "department": "Computer Science",
+      "subject": "Software Engineering",
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 5.1,
+      "exam_score": 42.9,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240185,
+      "student_name": "Isha Gupta",
+      "department": "Mechanical",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 62.8,
+      "study_hours_per_week": 5.9,
+      "exam_score": 43.3,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240460,
+      "student_name": "Sameer Kamble",
+      "department": "Mechanical",
+      "subject": "Operating Systems",
+      "attendance_percentage": 59.1,
+      "study_hours_per_week": 4.5,
+      "exam_score": 43.4,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240499,
+      "student_name": "Sanket Gupta",
+      "department": "Civil",
+      "subject": "Software Engineering",
+      "attendance_percentage": 62.3,
+      "study_hours_per_week": 5.6,
+      "exam_score": 43.4,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240502,
+      "student_name": "Sanket Bhosale",
+      "department": "Civil",
+      "subject": "Software Engineering",
+      "attendance_percentage": 59.4,
+      "study_hours_per_week": 4.4,
+      "exam_score": 43.5,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240316,
+      "student_name": "Deepak Kulkarni",
+      "department": "Information Technology",
+      "subject": "Computer Networks",
+      "attendance_percentage": 60.2,
+      "study_hours_per_week": 6.2,
+      "exam_score": 43.5,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240114,
+      "student_name": "Harsh Kulkarni",
+      "department": "Information Technology",
+      "subject": "Computer Networks",
+      "attendance_percentage": 54.7,
+      "study_hours_per_week": 4.9,
+      "exam_score": 43.6,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240286,
+      "student_name": "Amit Pandey",
+      "department": "Mechanical",
+      "subject": "Computer Networks",
+      "attendance_percentage": 53.4,
+      "study_hours_per_week": 7.0,
+      "exam_score": 43.7,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240456,
+      "student_name": "Sakshi Mane",
+      "department": "Civil",
+      "subject": "Computer Networks",
+      "attendance_percentage": 63.7,
+      "study_hours_per_week": 5.2,
+      "exam_score": 44.0,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240533,
+      "student_name": "Harsh More",
+      "department": "Electronics & Telecom",
+      "subject": "Software Engineering",
+      "attendance_percentage": 62.7,
+      "study_hours_per_week": 4.2,
+      "exam_score": 44.2,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240178,
+      "student_name": "Varun Gaikwad",
+      "department": "Computer Science",
+      "subject": "Computer Networks",
+      "attendance_percentage": 52.3,
+      "study_hours_per_week": 5.0,
+      "exam_score": 44.4,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240407,
+      "student_name": "Karan Pandey",
+      "department": "Computer Science",
+      "subject": "Data Structures & Algorithms",
+      "attendance_percentage": 59.6,
+      "study_hours_per_week": 7.6,
+      "exam_score": 44.5,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240202,
+      "student_name": "Sakshi Mane",
+      "department": "Civil",
+      "subject": "Operating Systems",
+      "attendance_percentage": 59.1,
+      "study_hours_per_week": 10.8,
+      "exam_score": 44.6,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240020,
+      "student_name": "Rohan Chavan",
+      "department": "Civil",
+      "subject": "Software Engineering",
+      "attendance_percentage": 57.5,
+      "study_hours_per_week": 10.2,
+      "exam_score": 44.7,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240001,
+      "student_name": "Gaurav Chavan",
+      "department": "Electronics & Telecom",
+      "subject": "Database Management Systems",
+      "attendance_percentage": 54.7,
+      "study_hours_per_week": 7.9,
+      "exam_score": 44.8,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240433,
+      "student_name": "Meera Gupta",
+      "department": "Mechanical",
+      "subject": "Computer Networks",
+      "attendance_percentage": 64.3,
+      "study_hours_per_week": 7.2,
+      "exam_score": 44.8,
+      "grade": "C"
+    },
+    {
+      "student_id": 20240046,
+      "student_name": "Yash Kulkarni",
+      "department": "Mechanical",
+      "subject": "Operating Systems",
+      "attendance_percentage": 56.3,
+      "study_hours_per_week": 5.2,
+      "exam_score": 44.9,
+      "grade": "C"
+    }
+  ],
+  "grade_distribution": {
+    "C": 162,
+    "B": 145,
+    "A+": 140,
+    "A": 76,
+    "F": 27
+  },
+  "scatter_sample": [
+    {
+      "attendance_percentage": 68.5,
+      "study_hours_per_week": 11.7,
+      "exam_score": 51.4,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 6.9,
+      "exam_score": 39.2,
+      "grade": "F",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 55.3,
+      "study_hours_per_week": 8.6,
+      "exam_score": 41.0,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 70.5,
+      "study_hours_per_week": 16.8,
+      "exam_score": 71.5,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 92.0,
+      "study_hours_per_week": 28.3,
+      "exam_score": 93.7,
+      "grade": "A+",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 62.7,
+      "study_hours_per_week": 4.2,
+      "exam_score": 44.2,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 74.8,
+      "study_hours_per_week": 16.6,
+      "exam_score": 62.5,
+      "grade": "B",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 64.4,
+      "study_hours_per_week": 12.3,
+      "exam_score": 50.6,
+      "grade": "C",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 96.2,
+      "study_hours_per_week": 30.7,
+      "exam_score": 93.1,
+      "grade": "A+",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 59.6,
+      "study_hours_per_week": 6.9,
+      "exam_score": 38.3,
+      "grade": "F",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 62.8,
+      "study_hours_per_week": 5.9,
+      "exam_score": 43.3,
+      "grade": "C",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 66.9,
+      "study_hours_per_week": 15.2,
+      "exam_score": 62.4,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 63.7,
+      "study_hours_per_week": 10.8,
+      "exam_score": 49.1,
+      "grade": "C",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 80.6,
+      "study_hours_per_week": 24.7,
+      "exam_score": 85.6,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 77.8,
+      "study_hours_per_week": 16.1,
+      "exam_score": 70.0,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 88.1,
+      "study_hours_per_week": 29.4,
+      "exam_score": 91.7,
+      "grade": "A+",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 95.9,
+      "study_hours_per_week": 28.3,
+      "exam_score": 93.2,
+      "grade": "A+",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 78.5,
+      "study_hours_per_week": 21.8,
+      "exam_score": 71.8,
+      "grade": "B",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 95.1,
+      "study_hours_per_week": 26.9,
+      "exam_score": 91.3,
+      "grade": "A+",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 73.4,
+      "study_hours_per_week": 16.0,
+      "exam_score": 65.3,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 72.0,
+      "study_hours_per_week": 17.5,
+      "exam_score": 63.3,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 73.6,
+      "study_hours_per_week": 16.6,
+      "exam_score": 61.8,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 82.9,
+      "study_hours_per_week": 19.9,
+      "exam_score": 73.4,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 71.4,
+      "study_hours_per_week": 20.7,
+      "exam_score": 67.1,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 88.6,
+      "study_hours_per_week": 31.8,
+      "exam_score": 98.4,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 84.2,
+      "study_hours_per_week": 22.0,
+      "exam_score": 75.8,
+      "grade": "A",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 91.0,
+      "study_hours_per_week": 30.6,
+      "exam_score": 97.7,
+      "grade": "A+",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 81.4,
+      "study_hours_per_week": 26.7,
+      "exam_score": 88.1,
+      "grade": "A+",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 79.9,
+      "study_hours_per_week": 19.0,
+      "exam_score": 69.5,
+      "grade": "B",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 63.5,
+      "study_hours_per_week": 12.8,
+      "exam_score": 51.0,
+      "grade": "C",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 67.3,
+      "study_hours_per_week": 9.3,
+      "exam_score": 54.3,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 69.2,
+      "study_hours_per_week": 15.6,
+      "exam_score": 63.4,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 4.4,
+      "exam_score": 35.1,
+      "grade": "F",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 84.4,
+      "study_hours_per_week": 26.3,
+      "exam_score": 90.1,
+      "grade": "A+",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 89.4,
+      "study_hours_per_week": 24.4,
+      "exam_score": 83.8,
+      "grade": "A",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 71.9,
+      "study_hours_per_week": 12.8,
+      "exam_score": 64.4,
+      "grade": "B",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 72.5,
+      "study_hours_per_week": 11.8,
+      "exam_score": 55.3,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 74.2,
+      "study_hours_per_week": 18.1,
+      "exam_score": 63.3,
+      "grade": "B",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 59.9,
+      "study_hours_per_week": 12.3,
+      "exam_score": 48.2,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 81.1,
+      "study_hours_per_week": 26.9,
+      "exam_score": 85.6,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 77.3,
+      "study_hours_per_week": 23.3,
+      "exam_score": 76.8,
+      "grade": "A",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 89.4,
+      "study_hours_per_week": 30.1,
+      "exam_score": 95.3,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 65.7,
+      "study_hours_per_week": 5.6,
+      "exam_score": 50.5,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 94.4,
+      "study_hours_per_week": 31.3,
+      "exam_score": 92.3,
+      "grade": "A+",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 85.7,
+      "study_hours_per_week": 20.2,
+      "exam_score": 72.9,
+      "grade": "B",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 72.8,
+      "study_hours_per_week": 20.9,
+      "exam_score": 77.3,
+      "grade": "A",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 81.9,
+      "study_hours_per_week": 22.8,
+      "exam_score": 86.0,
+      "grade": "A+",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 85.2,
+      "study_hours_per_week": 28.4,
+      "exam_score": 84.7,
+      "grade": "A",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 71.2,
+      "study_hours_per_week": 11.8,
+      "exam_score": 63.9,
+      "grade": "B",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 93.9,
+      "study_hours_per_week": 28.1,
+      "exam_score": 88.6,
+      "grade": "A+",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 65.1,
+      "study_hours_per_week": 11.1,
+      "exam_score": 59.0,
+      "grade": "C",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 76.5,
+      "study_hours_per_week": 16.2,
+      "exam_score": 71.6,
+      "grade": "B",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 72.5,
+      "study_hours_per_week": 12.4,
+      "exam_score": 61.9,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 85.2,
+      "study_hours_per_week": 28.9,
+      "exam_score": 84.4,
+      "grade": "A",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 52.6,
+      "study_hours_per_week": 6.4,
+      "exam_score": 42.1,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 61.8,
+      "study_hours_per_week": 11.3,
+      "exam_score": 56.4,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 72.2,
+      "study_hours_per_week": 17.8,
+      "exam_score": 72.5,
+      "grade": "B",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 64.5,
+      "study_hours_per_week": 11.5,
+      "exam_score": 49.7,
+      "grade": "C",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 96.6,
+      "study_hours_per_week": 29.4,
+      "exam_score": 91.2,
+      "grade": "A+",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 93.0,
+      "study_hours_per_week": 29.3,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 88.6,
+      "study_hours_per_week": 27.8,
+      "exam_score": 93.0,
+      "grade": "A+",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 96.3,
+      "study_hours_per_week": 28.3,
+      "exam_score": 97.8,
+      "grade": "A+",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 74.9,
+      "study_hours_per_week": 19.8,
+      "exam_score": 73.0,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 52.3,
+      "study_hours_per_week": 5.0,
+      "exam_score": 44.4,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 60.4,
+      "study_hours_per_week": 5.9,
+      "exam_score": 52.4,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 92.8,
+      "study_hours_per_week": 28.8,
+      "exam_score": 88.0,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 73.8,
+      "study_hours_per_week": 15.3,
+      "exam_score": 62.6,
+      "grade": "B",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 57.2,
+      "study_hours_per_week": 5.4,
+      "exam_score": 38.7,
+      "grade": "F",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 66.3,
+      "study_hours_per_week": 15.5,
+      "exam_score": 59.1,
+      "grade": "C",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 93.3,
+      "study_hours_per_week": 31.1,
+      "exam_score": 94.9,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 70.9,
+      "study_hours_per_week": 12.5,
+      "exam_score": 51.4,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 83.1,
+      "study_hours_per_week": 19.5,
+      "exam_score": 79.0,
+      "grade": "A",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 93.8,
+      "study_hours_per_week": 27.9,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 81.7,
+      "study_hours_per_week": 22.9,
+      "exam_score": 86.4,
+      "grade": "A+",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 76.5,
+      "study_hours_per_week": 21.5,
+      "exam_score": 69.6,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 66.3,
+      "study_hours_per_week": 15.6,
+      "exam_score": 64.6,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 64.3,
+      "study_hours_per_week": 10.9,
+      "exam_score": 53.1,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 65.8,
+      "study_hours_per_week": 8.3,
+      "exam_score": 55.2,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 72.7,
+      "study_hours_per_week": 12.7,
+      "exam_score": 61.8,
+      "grade": "B",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 78.0,
+      "study_hours_per_week": 22.9,
+      "exam_score": 74.3,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 95.7,
+      "study_hours_per_week": 31.9,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 67.6,
+      "study_hours_per_week": 10.9,
+      "exam_score": 55.5,
+      "grade": "C",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 69.5,
+      "study_hours_per_week": 16.5,
+      "exam_score": 64.3,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 60.7,
+      "study_hours_per_week": 5.9,
+      "exam_score": 41.2,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 76.8,
+      "study_hours_per_week": 24.5,
+      "exam_score": 81.7,
+      "grade": "A",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 78.2,
+      "study_hours_per_week": 17.2,
+      "exam_score": 74.6,
+      "grade": "B",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 75.3,
+      "study_hours_per_week": 21.2,
+      "exam_score": 67.4,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 71.1,
+      "study_hours_per_week": 14.4,
+      "exam_score": 58.3,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 67.6,
+      "study_hours_per_week": 9.1,
+      "exam_score": 58.8,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 94.7,
+      "study_hours_per_week": 29.8,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 71.4,
+      "study_hours_per_week": 17.5,
+      "exam_score": 59.5,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 73.6,
+      "study_hours_per_week": 16.3,
+      "exam_score": 72.0,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 61.5,
+      "study_hours_per_week": 9.6,
+      "exam_score": 45.4,
+      "grade": "C",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 88.4,
+      "study_hours_per_week": 25.5,
+      "exam_score": 88.8,
+      "grade": "A+",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 54.7,
+      "study_hours_per_week": 7.9,
+      "exam_score": 44.8,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 85.6,
+      "study_hours_per_week": 26.2,
+      "exam_score": 83.3,
+      "grade": "A",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 58.5,
+      "study_hours_per_week": 8.7,
+      "exam_score": 40.8,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 61.7,
+      "study_hours_per_week": 5.7,
+      "exam_score": 40.0,
+      "grade": "C",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 100.0,
+      "study_hours_per_week": 30.4,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 87.6,
+      "study_hours_per_week": 31.0,
+      "exam_score": 93.6,
+      "grade": "A+",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 77.2,
+      "study_hours_per_week": 15.6,
+      "exam_score": 70.0,
+      "grade": "B",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 82.5,
+      "study_hours_per_week": 20.1,
+      "exam_score": 75.5,
+      "grade": "A",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 84.0,
+      "study_hours_per_week": 19.5,
+      "exam_score": 76.2,
+      "grade": "A",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 66.0,
+      "study_hours_per_week": 9.1,
+      "exam_score": 48.6,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 81.8,
+      "study_hours_per_week": 17.3,
+      "exam_score": 77.1,
+      "grade": "A",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 60.9,
+      "study_hours_per_week": 4.4,
+      "exam_score": 41.0,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 78.1,
+      "study_hours_per_week": 25.1,
+      "exam_score": 78.3,
+      "grade": "A",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 60.8,
+      "study_hours_per_week": 12.3,
+      "exam_score": 53.2,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 73.2,
+      "study_hours_per_week": 16.3,
+      "exam_score": 60.4,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 90.6,
+      "study_hours_per_week": 28.1,
+      "exam_score": 94.2,
+      "grade": "A+",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 4.6,
+      "exam_score": 32.7,
+      "grade": "F",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 88.4,
+      "study_hours_per_week": 22.6,
+      "exam_score": 84.8,
+      "grade": "A",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 63.2,
+      "study_hours_per_week": 4.5,
+      "exam_score": 49.7,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 89.3,
+      "study_hours_per_week": 27.1,
+      "exam_score": 91.1,
+      "grade": "A+",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 70.5,
+      "study_hours_per_week": 13.9,
+      "exam_score": 68.8,
+      "grade": "B",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 83.3,
+      "study_hours_per_week": 21.2,
+      "exam_score": 83.0,
+      "grade": "A",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 64.8,
+      "study_hours_per_week": 11.4,
+      "exam_score": 56.8,
+      "grade": "C",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 82.7,
+      "study_hours_per_week": 21.4,
+      "exam_score": 82.5,
+      "grade": "A",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 60.9,
+      "study_hours_per_week": 9.3,
+      "exam_score": 51.5,
+      "grade": "C",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 79.2,
+      "study_hours_per_week": 22.3,
+      "exam_score": 82.7,
+      "grade": "A",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 79.0,
+      "study_hours_per_week": 15.0,
+      "exam_score": 62.5,
+      "grade": "B",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 66.4,
+      "study_hours_per_week": 14.2,
+      "exam_score": 63.0,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 81.1,
+      "study_hours_per_week": 24.5,
+      "exam_score": 81.6,
+      "grade": "A",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 70.6,
+      "study_hours_per_week": 15.6,
+      "exam_score": 61.8,
+      "grade": "B",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 57.8,
+      "study_hours_per_week": 4.0,
+      "exam_score": 35.0,
+      "grade": "F",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 81.9,
+      "study_hours_per_week": 23.5,
+      "exam_score": 82.0,
+      "grade": "A",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 82.8,
+      "study_hours_per_week": 21.3,
+      "exam_score": 74.6,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 69.4,
+      "study_hours_per_week": 16.5,
+      "exam_score": 56.8,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 71.3,
+      "study_hours_per_week": 20.3,
+      "exam_score": 70.6,
+      "grade": "B",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 57.7,
+      "study_hours_per_week": 5.9,
+      "exam_score": 46.4,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 98.4,
+      "study_hours_per_week": 30.6,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 75.9,
+      "study_hours_per_week": 13.0,
+      "exam_score": 62.8,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 98.9,
+      "study_hours_per_week": 31.1,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 89.5,
+      "study_hours_per_week": 22.4,
+      "exam_score": 81.7,
+      "grade": "A",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 82.4,
+      "study_hours_per_week": 23.8,
+      "exam_score": 88.7,
+      "grade": "A+",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 72.2,
+      "study_hours_per_week": 18.7,
+      "exam_score": 65.4,
+      "grade": "B",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 83.2,
+      "study_hours_per_week": 18.0,
+      "exam_score": 75.5,
+      "grade": "A",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 67.6,
+      "study_hours_per_week": 8.9,
+      "exam_score": 53.0,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 62.1,
+      "study_hours_per_week": 13.8,
+      "exam_score": 54.9,
+      "grade": "C",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 62.9,
+      "study_hours_per_week": 13.2,
+      "exam_score": 49.8,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 82.7,
+      "study_hours_per_week": 26.4,
+      "exam_score": 91.7,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 74.7,
+      "study_hours_per_week": 12.0,
+      "exam_score": 60.8,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 73.7,
+      "study_hours_per_week": 16.7,
+      "exam_score": 60.2,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 71.3,
+      "study_hours_per_week": 13.5,
+      "exam_score": 64.5,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 59.6,
+      "study_hours_per_week": 7.5,
+      "exam_score": 38.1,
+      "grade": "F",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 74.0,
+      "study_hours_per_week": 19.1,
+      "exam_score": 67.7,
+      "grade": "B",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 58.5,
+      "study_hours_per_week": 4.9,
+      "exam_score": 37.7,
+      "grade": "F",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 60.8,
+      "study_hours_per_week": 8.8,
+      "exam_score": 51.1,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 64.3,
+      "study_hours_per_week": 14.9,
+      "exam_score": 65.7,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 86.7,
+      "study_hours_per_week": 30.0,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 92.9,
+      "study_hours_per_week": 27.2,
+      "exam_score": 96.2,
+      "grade": "A+",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 76.2,
+      "study_hours_per_week": 18.5,
+      "exam_score": 68.5,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 78.0,
+      "study_hours_per_week": 19.4,
+      "exam_score": 74.2,
+      "grade": "B",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 57.5,
+      "study_hours_per_week": 10.2,
+      "exam_score": 44.7,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 59.9,
+      "study_hours_per_week": 6.4,
+      "exam_score": 49.5,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 55.3,
+      "study_hours_per_week": 6.2,
+      "exam_score": 37.9,
+      "grade": "F",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 80.6,
+      "study_hours_per_week": 16.5,
+      "exam_score": 71.0,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 60.4,
+      "study_hours_per_week": 4.8,
+      "exam_score": 39.9,
+      "grade": "F",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 100.0,
+      "study_hours_per_week": 32.0,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 90.6,
+      "study_hours_per_week": 24.4,
+      "exam_score": 90.1,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 92.4,
+      "study_hours_per_week": 29.7,
+      "exam_score": 89.7,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 91.8,
+      "study_hours_per_week": 29.3,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 66.1,
+      "study_hours_per_week": 6.1,
+      "exam_score": 47.4,
+      "grade": "C",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 96.1,
+      "study_hours_per_week": 28.2,
+      "exam_score": 87.4,
+      "grade": "A+",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 62.9,
+      "study_hours_per_week": 8.5,
+      "exam_score": 46.9,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 4.7,
+      "exam_score": 41.8,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 85.6,
+      "study_hours_per_week": 30.4,
+      "exam_score": 92.9,
+      "grade": "A+",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 57.6,
+      "study_hours_per_week": 8.5,
+      "exam_score": 42.2,
+      "grade": "C",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 82.8,
+      "study_hours_per_week": 27.5,
+      "exam_score": 92.8,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 79.7,
+      "study_hours_per_week": 24.3,
+      "exam_score": 84.5,
+      "grade": "A",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 80.3,
+      "study_hours_per_week": 22.2,
+      "exam_score": 80.5,
+      "grade": "A",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 54.5,
+      "study_hours_per_week": 8.2,
+      "exam_score": 47.7,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 60.1,
+      "study_hours_per_week": 11.4,
+      "exam_score": 45.5,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 74.0,
+      "study_hours_per_week": 12.3,
+      "exam_score": 63.8,
+      "grade": "B",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 79.1,
+      "study_hours_per_week": 22.0,
+      "exam_score": 74.8,
+      "grade": "B",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 82.8,
+      "study_hours_per_week": 28.5,
+      "exam_score": 85.9,
+      "grade": "A+",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 78.9,
+      "study_hours_per_week": 22.8,
+      "exam_score": 80.8,
+      "grade": "A",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 54.7,
+      "study_hours_per_week": 4.9,
+      "exam_score": 43.6,
+      "grade": "C",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 84.5,
+      "study_hours_per_week": 21.3,
+      "exam_score": 84.6,
+      "grade": "A",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 70.7,
+      "study_hours_per_week": 13.9,
+      "exam_score": 62.2,
+      "grade": "B",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 86.8,
+      "study_hours_per_week": 22.6,
+      "exam_score": 85.2,
+      "grade": "A+",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 5.1,
+      "exam_score": 42.9,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 65.1,
+      "study_hours_per_week": 14.7,
+      "exam_score": 56.5,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 58.9,
+      "study_hours_per_week": 8.3,
+      "exam_score": 50.5,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 96.0,
+      "study_hours_per_week": 27.4,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 62.5,
+      "study_hours_per_week": 8.6,
+      "exam_score": 55.7,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 94.0,
+      "study_hours_per_week": 31.6,
+      "exam_score": 93.6,
+      "grade": "A+",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 53.6,
+      "study_hours_per_week": 4.7,
+      "exam_score": 45.3,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 82.4,
+      "study_hours_per_week": 27.7,
+      "exam_score": 83.1,
+      "grade": "A",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 66.2,
+      "study_hours_per_week": 7.7,
+      "exam_score": 50.4,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 5.3,
+      "exam_score": 45.2,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 70.2,
+      "study_hours_per_week": 19.0,
+      "exam_score": 62.6,
+      "grade": "B",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 69.5,
+      "study_hours_per_week": 9.7,
+      "exam_score": 55.0,
+      "grade": "C",
+      "department": "Information Technology"
+    },
+    {
+      "attendance_percentage": 76.1,
+      "study_hours_per_week": 16.3,
+      "exam_score": 72.7,
+      "grade": "B",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 92.4,
+      "study_hours_per_week": 29.9,
+      "exam_score": 98.5,
+      "grade": "A+",
+      "department": "Mechanical"
+    },
+    {
+      "attendance_percentage": 68.9,
+      "study_hours_per_week": 13.2,
+      "exam_score": 53.4,
+      "grade": "C",
+      "department": "Computer Science"
+    },
+    {
+      "attendance_percentage": 64.5,
+      "study_hours_per_week": 7.2,
+      "exam_score": 54.0,
+      "grade": "C",
+      "department": "Electronics & Telecom"
+    },
+    {
+      "attendance_percentage": 68.7,
+      "study_hours_per_week": 15.8,
+      "exam_score": 67.4,
+      "grade": "B",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 56.7,
+      "study_hours_per_week": 7.0,
+      "exam_score": 42.4,
+      "grade": "C",
+      "department": "Civil"
+    },
+    {
+      "attendance_percentage": 52.0,
+      "study_hours_per_week": 6.3,
+      "exam_score": 37.5,
+      "grade": "F",
+      "department": "Mechanical"
+    }
+  ]
+}
